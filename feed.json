@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-12-18T16:52:37+09:00",
+ "checked": "2026-12-18T16:55:09+09:00",
  "sources": [
   {
    "format": 3,
@@ -15,21 +15,21 @@
    "source": "MBK장학재단",
    "url": "https://www.mbkscholars.org/kor/support/selection_list.html",
    "count": 1,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "민간·재단"
   },
   {
    "source": "우양재단",
    "url": "https://www.wooyang.org/News/",
    "count": 1,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "민간·재단"
   },
   {
    "source": "국립순천대",
    "url": "https://www.scnu.ac.kr/SCNU/na/ntt/selectNttList.do?bbsId=4489&mi=8692",
    "count": 7,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
@@ -37,7 +37,7 @@
    "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do",
    "count": 0,
    "error": "URLError",
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
@@ -45,28 +45,28 @@
    "url": "https://life.u1.ac.kr/u1/community/scholarship.do",
    "count": 0,
    "error": "URLError",
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "연세대 전기전자",
    "url": "https://yfl.yonsei.ac.kr/ee/community/academic_notice.do",
    "count": 4,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "서울대 학부대학",
    "url": "https://snuc.snu.ac.kr/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/",
    "count": 11,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "서울대 공대 산업공학",
    "url": "https://ie.snu.ac.kr/notice/",
    "count": 9,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
@@ -74,63 +74,63 @@
    "url": "https://www.kosaf.go.kr/ko/notice.do?ctgrId1=0000000002",
    "count": 0,
    "error": "대상 링크 미확인",
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "공공기관"
   },
   {
    "source": "이화여대",
    "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do",
    "count": 14,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "서울대 농생대",
    "url": "https://cals.snu.ac.kr/board/scholarship",
    "count": 9,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "연세대 미래",
    "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do",
    "count": 13,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "경희대",
    "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/list.do?menuNo=12300032",
    "count": 10,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "동아대",
    "url": "https://www.donga.ac.kr/academics/scholarship/notices",
    "count": 10,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "전주대",
    "url": "https://engin.jj.ac.kr/jj/community/notice03.do",
    "count": 21,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "국민대",
    "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/index.do",
    "count": 14,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
    "source": "동국대",
    "url": "https://www.dongguk.edu/article/JANGHAKNOTICE/list",
-   "count": 18,
-   "checked": "2026-12-18T16:52:37+09:00",
+   "count": 16,
+   "checked": "2026-12-18T16:55:09+09:00",
    "group": "대학"
   },
   {
@@ -1477,39 +1477,6 @@
    "scope": "scholarship"
   },
   {
-   "source": "한국지도자육성장학재단",
-   "home": "https://www.kosffl.or.kr/news/notice",
-   "url": "https://www.kosffl.or.kr/news/notice",
-   "group": "민간·재단",
-   "checked": "2026-12-18T16:52:37+09:00",
-   "count": 0,
-   "rule": "2026-12-v3",
-   "scope": "unverified",
-   "error": "장학 안내 미확인"
-  },
-  {
-   "source": "SBS문화재단",
-   "home": "https://foundation.sbs.co.kr/scholarship/introduce/",
-   "url": "https://foundation.sbs.co.kr/scholarship/introduce/",
-   "group": "민간·재단",
-   "checked": "2026-12-18T16:52:37+09:00",
-   "count": 0,
-   "rule": "2026-12-v3",
-   "scope": "unverified",
-   "error": "장학 안내 미확인"
-  },
-  {
-   "source": "서울대학교발전재단",
-   "home": "https://www.snu.or.kr/new/?page_id=5931",
-   "url": "https://www.snu.or.kr/new/?page_id=5931",
-   "group": "민간·재단",
-   "checked": "2026-12-18T16:52:37+09:00",
-   "count": 0,
-   "rule": "2026-12-v3",
-   "scope": "unverified",
-   "error": "장학 안내 미확인"
-  },
-  {
    "source": "호반장학재단",
    "home": "https://www.hobansf.or.kr/kr/main",
    "url": "https://www.hobansf.or.kr/kr/news/notice/list",
@@ -1518,37 +1485,6 @@
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
-  },
-  {
-   "source": "경기도민회장학회",
-   "home": "https://ggdm.kr/",
-   "url": "https://ggdm.kr/",
-   "group": "민간·재단",
-   "checked": "2026-12-18T16:52:37+09:00",
-   "count": 0,
-   "rule": "2026-12-v3",
-   "error": "HTTP 403"
-  },
-  {
-   "source": "한국로타리장학문화재단",
-   "home": "https://www.krf.or.kr/",
-   "url": "https://www.krf.or.kr/",
-   "group": "민간·재단",
-   "checked": "2026-12-18T16:52:37+09:00",
-   "count": 0,
-   "rule": "2026-12-v3",
-   "scope": "unverified",
-   "error": "장학 안내 미확인"
-  },
-  {
-   "source": "운해장학재단",
-   "home": "https://www.woonhaefoundation.org/",
-   "url": "https://www.woonhaefoundation.org/",
-   "group": "민간·재단",
-   "checked": "2026-12-18T16:52:37+09:00",
-   "count": 0,
-   "rule": "2026-12-v3",
-   "error": "인증서 확인 실패"
   }
  ],
  "items": [

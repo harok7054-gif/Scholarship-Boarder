@@ -119,6 +119,8 @@ export function combine(catalog,feed){
     if(existing){
       if(item.url!==existing.url&&!existing.links.some(x=>x.url===item.url)) existing.links.push({url:item.url,source:item.source})
       if(existing.url===item.url && item.end && existing.end && item.end!==existing.end){
+        // A previously reviewed general deadline can coexist with a stricter campus submission date.
+        if(existing.reviewedLaterDate===item.end && existing.end<item.end && !item.time)continue
         existing.note='자동 수집한 기한('+item.end+')과 검토본('+existing.end+')이 다릅니다. 원문을 다시 확인하세요.'
         delete existing.end
         delete existing.time

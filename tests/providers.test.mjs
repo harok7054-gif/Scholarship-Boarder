@@ -47,3 +47,11 @@ test('Keep an alternative percentile route when the GPA is low',()=>{
   assert.deepEqual(compare(offer,{score:'3.4',scale:'4.5'}).unknown,['평점'])
   assert.deepEqual(compare(offer,{score:'3.5',scale:'4.5'}).pass,['평점'])
 })
+
+test('A reviewed campus cutoff survives only the documented later date',()=>{
+  const item={id:'ref',title:'장학금 신청 안내',source:'대학 A',url:'https://example.edu/apply',end:'2026-12-22',time:'13:00',reviewedLaterDate:'2026-12-30'}
+  const result=(update)=>combine([item],{items:[{title:item.title,source:item.source,id:'a',url:item.url,...update}]})[0]
+  assert.equal(result({end:'2026-12-30'}).end,'2026-12-22')
+  assert.equal(result({end:'2026-12-21'}).end,undefined)
+  assert.equal(result({end:'2026-12-30',time:'10:00'}).end,undefined)
+})

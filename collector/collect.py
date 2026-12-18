@@ -1,4 +1,6 @@
 """Collect public scholarship announcements. No applicant data or linked files."""
+import csv
+import io
 import json
 import re
 import sys
@@ -21,13 +23,12 @@ SOURCES = {
     'MBK장학재단': 'https://www.mbkscholars.org/kor/support/selection_list.html',
     '우양재단': 'https://www.wooyang.org/News/',
     '국립순천대': 'https://www.scnu.ac.kr/SCNU/na/ntt/selectNttList.do?bbsId=4489&mi=8692',
-    '아주대': 'https://education.ajou.ac.kr/kr/ajou/notice_scholarship.do',
-    '유원대': 'https://www.u1.ac.kr/u1/community/scholarship.do',
+    '아주대': 'https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do',
+    '유원대': 'https://life.u1.ac.kr/u1/community/scholarship.do',
     '연세대 전기전자': 'https://yfl.yonsei.ac.kr/ee/community/academic_notice.do',
     '서울대 학부대학': 'https://snuc.snu.ac.kr/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/',
     '서울대 공대 산업공학': 'https://ie.snu.ac.kr/notice/',
-    '경상국립대': 'https://www.gnu.ac.kr/main/na/ntt/selectNttList.do?mi=1376',
-    '한국장학재단': 'https://www.kosaf.go.kr/ko/notice.do',
+    '한국장학재단': 'https://www.kosaf.go.kr/ko/notice.do?ctgrId1=0000000002',
     '이화여대': 'https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do',
     '서울대 농생대': 'https://cals.snu.ac.kr/board/scholarship',
     '연세대 미래': 'https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do',
@@ -71,7 +72,7 @@ def dates(title, description, base):
         if len(line)>480 or re.search('발표일|서류제출 및 가구원|이후 일자|연장 전',line):
             continue
         if line != title and (not re.search(r'접수|신청|제출\s*(?:기간|기한)|지원\s*기간|서류 제출', line)
-                              or re.search('추천기한|합격|발표|대학에서|재단으로|학교에서|면접|동의기간', line)):
+                              or re.search('추천기한|합격|발표|대학에서|재단으로|학교에서|면접|동의기간|연수기간|활동기간', line)):
             continue
         hits = list(DAY.finditer(line))
         if not hits:
@@ -93,7 +94,7 @@ def dates(title, description, base):
                 result['time'] = f'{int(m[4]):02d}:{int(m[5] or m[6] or 0):02d}'
             if j > 0 and re.fullmatch(r'[\s~∼～부터]+', line[hits[j-1].end():m.start()]):
                 start = day_value(hits[j-1], base)
-                if start and start <= end:
+                if start and 0 <= (end-start).days <= 190:
                     result['start'] = str(start)
                     if hits[j-1][4] and int(hits[j-1][4]) < 24 and int(hits[j-1][5] or hits[j-1][6] or 0)<60:
                         result['begin'] = f'{int(hits[j-1][4]):02d}:{int(hits[j-1][5] or hits[j-1][6] or 0):02d}'
@@ -208,7 +209,7 @@ class Client:
                 raise
             self.robot.parse([])
 
-    def read(self,url,robots=False):
+    def read(self,url,robots=False,public_data=False):
         for _ in range(3):
             if not safe(self.base,url) or (not robots and not self.robot.can_fetch(BOT,url)):
                 raise PermissionError('robots or scope')
@@ -216,10 +217,11 @@ class Client:
             self.last = time.monotonic()
             try:
                 with self.http.open(Request(url,headers={'User-Agent':UA,'Accept':'text/html,text/plain'}),timeout=12) as res:
-                    if res.headers.get_content_type() not in ('text/html','text/plain','application/xhtml+xml'):
+                    if not public_data and res.headers.get_content_type() not in ('text/html','text/plain','application/xhtml+xml'):
                         raise ValueError('content type')
-                    data = res.read(2500001)
-                    if len(data)>2500000:
+                    limit = 12_000_000 if public_data else 6_000_000
+                    data = res.read(limit+1)
+                    if len(data)>limit:
                         raise ValueError('oversize')
                     try:
                         return data.decode('utf-8-sig')
@@ -251,7 +253,7 @@ def error_message(exc):
         return 'HTTP '+str(exc.code)
     if isinstance(exc,PermissionError):
         return '수집 범위 제한'
-    if type(exc) is ValueError and str(exc) in ('content type','oversize','redirect'):
+    if type(exc) is ValueError and str(exc) in ('content type','oversize','redirect','metadata','columns','no recent records'):
         return str(exc)
     return type(exc).__name__
 
@@ -298,19 +300,122 @@ def scan(item, old, now):
     return state,results
 
 
+# Daily check of KOSAF's monthly open dataset (no API token or applicant data).
+REGISTRY='한국장학재단 공공데이터'
+REGISTRY_INFO='https://www.data.go.kr/data/15028252/fileData.do'
+METADATA='https://www.data.go.kr/tcs/dss/selectFileDataDownload.do?fileDetailSn=1&publicDataPk=15028252'
+DOWNLOAD='https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId={}&fileDetailSn=1'
+
+
+def parse_csv(raw,now):
+    # Keep the recent window used for the public boards. Never fetch applicant URLs.
+    raw=raw.lstrip('\ufeff \n\r')
+    reader=csv.DictReader(io.StringIO(raw))
+    if not reader.fieldnames or '상품명' not in reader.fieldnames or '모집종료일' not in reader.fieldnames:
+        raise ValueError('columns')
+    entries={}
+    for row in reader:
+        def get(key, size=125):
+            txt=norm(row.get(key))
+            if not txt or txt in ('해당없음','해당 없음','-','정보없음','없음'):
+                return ''
+            txt=re.sub(r'\S+@\S+|0\d{1,3}-\d{3,4}-\d{4}','',txt)
+            return txt[:size]+('…' if len(txt)>size else '')
+        def stamp(key):
+            nums=re.sub(r'[^0-9]','',get(key))
+            if len(nums)==8:
+                try:
+                    return datetime.strptime(nums,'%Y%m%d').date()
+                except ValueError:
+                    pass
+        title,org=get('상품명'),get('운영기관명')
+        end,start=stamp('모집종료일'),stamp('모집시작일')
+        if not title or not org or '장학' not in get('상품구분') or not end or not start or end<start:
+            continue
+        if (now.date()-end).days>=100 or start>now.date()+timedelta(days=366):
+            continue
+        homepage=get('홈페이지 주소',450).strip()
+        if homepage.startswith('www.'):
+            homepage='https://'+homepage
+        try:
+            v=urlsplit(homepage)
+            if v.scheme not in ('http','https') or not v.netloc or v.username or ' ' in homepage:
+                homepage=REGISTRY_INFO
+        except ValueError:
+            homepage=REGISTRY_INFO
+        key='|'.join(('kosaf',org,title,str(start),get('학년구분'),get('학과구분')))
+        uid=sha256(key.encode()).hexdigest()[:16]
+        kind=get('운영기관구분')
+        sector=('지자체' if '지방' in kind or '지자체' in kind else '민간·재단' if '민간' in kind or '재단' in kind else
+                '대학' if '대학' in kind else '국가' if '정부' in kind or '공공' in kind else '교외')
+        money=get('지원내역 상세내용',190)
+        conditions=[get(c) for c in ['성적기준 상세내용','소득기준 상세내용','특정자격 상세내용','지역거주여부 상세내용','자격제한 상세내용']]
+        condition=' · '.join(x for x in conditions if x)
+        details=fields(title,'\n'.join(conditions[:2]+[money]),start)
+        for attr in ('time','begin','start','end','sector'):
+            details.pop(attr,None)
+        if '등록금' in money and '생활비' not in money:
+            details['type']='등록금'
+        if '생활비' in money and '등록금' not in money:
+            details['type']='생활비'
+        if not details.get('money') and len(money)<=24 and money:
+            details['money']=money
+        if not details.get('money') and (m:=re.fullmatch(r'\s*(학기당|월|연|최대|1인당)?\s*([\d,]+)\s*만\s*원\s*',money)):
+            details['amount']=int(m[2].replace(',',''))
+        if '이공계' in get('학과구분') and '인문' not in get('학과구분'):
+            details['stem']=True
+        obj=dict(id=uid,auto=True,registry=True,source=REGISTRY,title=title,org=org,url=homepage,
+                 sector=sector,start=str(start),end=str(end),**details)
+        if condition: obj['condition']=condition
+        if money: obj['benefit']=money
+        docs=get('제출서류 상세내용',170)
+        if docs: obj['documents']=docs
+        entries[uid]=obj
+    return list(entries.values())
+
+
+def registry(old,now,previous):
+    saved=[v for v in old.values() if v.get('registry')]
+    old_info=next((s for s in previous.get('sources',[]) if s['source']==REGISTRY),{})
+    if old_info.get('checked','')[:10]==str(now.date()) and not old_info.get('error') and saved:
+        return dict(old_info,count=len(saved)),saved
+    info={'source':REGISTRY,'url':REGISTRY_INFO,'count':0,'checked':now.isoformat()}
+    try:
+        client=Client(REGISTRY_INFO)
+        meta=json.loads(client.read(METADATA,public_data=True))
+        code=meta.get('atchFileId','')
+        if not re.fullmatch(r'FILE_[0-9]+',str(code)):
+            raise ValueError('metadata')
+        info['file']=code
+        rows=saved if saved and old_info.get('file')==code and not old_info.get('error') else parse_csv(client.read(DOWNLOAD.format(code),public_data=True),now)
+        if not rows:
+            raise ValueError('no recent records')
+        info['count']=len(rows)
+    except Exception as exc:
+        info['error']=error_message(exc)
+        rows=saved
+    print(json.dumps(info,ensure_ascii=False),flush=True)
+    return info,rows
+
+
 def main(dest):
     now=datetime.now(KST).replace(microsecond=0)
     previous=json.loads(dest.read_text()) if dest.exists() else {}
-    active={x['id']:x for x in previous.get('items',[]) if x.get('source') in SOURCES and
+    active={x['id']:x for x in previous.get('items',[]) if (x.get('source') in SOURCES or x.get('registry')) and
             (now.date()-date.fromisoformat(x.get('end') or x.get('posted') or x['first'][:10])).days < 100}
-    states=[]
+    state,rows_registry=registry(active,now,previous)
+    active={k:v for k,v in active.items() if not v.get('registry')}
+    states=[state]
+    old=active.copy()
     with ThreadPoolExecutor(max_workers=5) as pool:
-        for state,rows in pool.map(lambda kv:scan(kv,active.copy(),now),SOURCES.items()):
+        for state,rows in pool.map(lambda kv:scan(kv,old,now),SOURCES.items()):
             states.append(state)
             active.update({r['id']:r for r in rows})
-    if not any(s['count'] for s in states):
+    active.update({r['id']:r for r in rows_registry})
+    if not any(s['count'] for s in states if s['source']!=REGISTRY):
         raise RuntimeError('No usable board. Keeping last published feed.')
     output={'version':1,'checked':now.isoformat(),'sources':states,'items':sorted(active.values(),key=lambda r:r['id'])}
+    print(f'Feed: {len(active)} records, {sum(bool(v.get("end")) for v in active.values())} with deadlines')
     tmp=dest.with_suffix('.tmp')
     tmp.write_text(json.dumps(output,ensure_ascii=False,indent=1)+'\n')
     tmp.replace(dest)

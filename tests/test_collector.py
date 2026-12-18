@@ -22,3 +22,17 @@ class Capture(unittest.TestCase):
     def test_criteria(self):
         data=fields('이공계 장학금 신청','장학금액: 학기당 300만원\n성적 3.5/4.5 이상\n소득분위 8구간 이하',NOW)
         self.assertEqual([data['amount'],data['income'],data['gpa'],data['stem']],[300,8,{'4.5':3.5},True])
+
+class OfficialData(unittest.TestCase):
+    def test_public_csv(self):
+        from collector.collect import parse_csv
+        from datetime import datetime
+        data='운영기관명,상품명,상품구분,모집시작일,모집종료일,홈페이지 주소,운영기관구분\n'+\
+             '학교,이공계 장학,장학금,2026-12-01,20270102,https://example.org,민간\n'+\
+             '학교,은행 대출,대출,2026-12-01,20270102,,정부\n'
+        rows=parse_csv(data,datetime(2026,12,18))
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['end'],'2027-01-02')
+        self.assertEqual(rows[0]['sector'],'민간·재단')
+    def test_deadline_correction(self):
+        self.assertEqual(dates('장학생 선발 ~12/18 17:00 변경 ~12/20 18:00', '',NOW)['time'],'18:00')

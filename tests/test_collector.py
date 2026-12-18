@@ -45,3 +45,13 @@ class OfficialData(unittest.TestCase):
         self.assertEqual(r['url'],'https://www.kosaf.go.kr/ko/scholar.do?pg=x')
         self.assertEqual(r['sector'],'국가')
         self.assertEqual(r['amount'],120)
+    def test_operator_index(self):
+        from collector.collect import directory
+        data='운영기관명,상품명,상품구분,홈페이지 주소\n'+\
+             '(재)재단,신입 장학,장학금,https://www.example.org/board?id=10\n'+\
+             '재단법인 재단,졸업 장학,장학금,https://fake@example.org/\n'+\
+             '비대상,융자,대출,http://example1.org\n'
+        idx=directory(data,NOW,'test')['items']
+        self.assertEqual(len(idx),1)
+        self.assertEqual(idx[0]['urls'],['www.example.org'])
+        self.assertEqual(idx[0]['examples'],['신입 장학','졸업 장학'])

@@ -387,14 +387,46 @@ def parse_csv(raw,now):
     return list(entries.values())
 
 
-def registry(old,now,previous):
+def organization_name(name):
+    return re.sub(r'^(?:(?:\(재단법인\)|\(재\)|\(사\)|\(재단\)|재단법인|사단법인|사회복지법인|공익법인)\s*)+', '',norm(name))
+
+
+def directory(raw,now,code):
+    """Index annual scholarship operators, keeping them separate from direct checks."""
+    orgs={}
+    for row in csv.DictReader(io.StringIO(raw.lstrip('\ufeff \n\r'))):
+        if '장학' not in norm(row.get('상품구분')):
+            continue
+        name=organization_name(row.get('운영기관명'))
+        if len(name)<2 or '@' in name or len(name)>88:
+            continue
+        k=name.replace(' ','')
+        kind=norm(row.get('운영기관구분'))
+        record=orgs.setdefault(k,{'name':name,'kind':kind,'urls':[], 'examples':[]})
+        site=norm(row.get('홈페이지 주소')).strip()
+        if site.startswith('www.'):
+            site='https://'+site
+        try:
+            u=urlsplit(site)
+            if (u.scheme in ('http','https') and re.fullmatch(r'[a-zA-Z0-9.-]+\.[a-zA-Z]{2,9}',u.netloc)
+                    and '..' not in u.netloc and u.netloc.lower() not in record['urls']):
+                record['urls'].append(u.netloc.lower())
+        except ValueError:
+            pass
+        product=norm(row.get('상품명'))
+        if product and len(record['examples'])<4 and product not in record['examples'] and '@' not in product:
+            record['examples'].append(product[:90])
+    return {'checked':now.isoformat(),'file':code,'url':REGISTRY_INFO,'items':sorted(orgs.values(),key=lambda r:r['name'])}
+
+
+def registry(old,now,previous,index_path):
     saved=[v for v in old.values() if v.get('registry')]
     old_info=next((s for s in previous.get('sources',[]) if s['source']==REGISTRY),{})
-    if old_info.get('format')!=2:
+    if old_info.get('format')!=3 or not index_path.is_file():
         old_info={}
     if old_info.get('checked','')[:10]==str(now.date()) and not old_info.get('error') and saved:
         return dict(old_info,count=len(saved)),saved
-    info={'format':2,'source':REGISTRY,'url':REGISTRY_INFO,'count':0,'checked':now.isoformat()}
+    info={'format':3,'source':REGISTRY,'url':REGISTRY_INFO,'count':0,'checked':now.isoformat()}
     try:
         client=Client(REGISTRY_INFO)
         meta=json.loads(client.read(METADATA,public_data=True))
@@ -402,7 +434,15 @@ def registry(old,now,previous):
         if not re.fullmatch(r'FILE_[0-9]+',str(code)):
             raise ValueError('metadata')
         info['file']=code
-        rows=saved if saved and old_info.get('file')==code and not old_info.get('error') else parse_csv(client.read(DOWNLOAD.format(code),public_data=True),now)
+        if saved and old_info.get('file')==code and not old_info.get('error'):
+            rows=saved
+        else:
+            raw=client.read(DOWNLOAD.format(code),public_data=True)
+            rows=parse_csv(raw,now)
+            if rows:
+                index=directory(raw,now,code)
+                print('Directory:',len(index['items']),'operators',flush=True)
+                index_path.write_text(json.dumps(index,ensure_ascii=False,indent=1)+'\n')
         if not rows:
             raise ValueError('no recent records')
         info['count']=len(rows)
@@ -418,7 +458,7 @@ def main(dest):
     previous=json.loads(dest.read_text()) if dest.exists() else {}
     active={x['id']:x for x in previous.get('items',[]) if (x.get('source') in SOURCES or x.get('registry')) and
             (now.date()-date.fromisoformat(x.get('end') or x.get('posted') or x['first'][:10])).days < 100}
-    state,rows_registry=registry(active,now,previous)
+    state,rows_registry=registry(active,now,previous,dest.with_name('directory.json'))
     active={k:v for k,v in active.items() if not v.get('registry')}
     states=[state]
     old=active.copy()

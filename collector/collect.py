@@ -194,7 +194,10 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 class Client:
-    def __init__(self, root):
+    def __init__(self, root, timeout=12, window=None):
+        self.timeout=timeout
+        self.until=time.monotonic()+window if window else None
+        self.last_url=root
         self.base = root
         self.http = build_opener(NoRedirect)
         self.robot = RobotFileParser()
@@ -213,10 +216,14 @@ class Client:
         for _ in range(3):
             if not safe(self.base,url) or (not robots and not self.robot.can_fetch(BOT,url)):
                 raise PermissionError('robots or scope')
-            time.sleep(max(0, self.delay-(time.monotonic()-self.last)))
+            wait=max(0, self.delay-(time.monotonic()-self.last))
+            if self.until and time.monotonic()+wait>=self.until:
+                raise TimeoutError()
+            time.sleep(wait)
             self.last = time.monotonic()
             try:
-                with self.http.open(Request(url,headers={'User-Agent':UA,'Accept':'text/html,text/plain'}),timeout=12) as res:
+                with self.http.open(Request(url,headers={'User-Agent':UA,'Accept':'text/html,text/plain'}),timeout=self.timeout) as res:
+                    self.last_url=url
                     if not public_data and res.headers.get_content_type() not in ('text/html','text/plain','application/xhtml+xml'):
                         raise ValueError('content type')
                     limit = 12_000_000 if public_data else 6_000_000
@@ -454,20 +461,32 @@ def registry(old,now,previous,index_path):
 
 
 def main(dest):
+    if __package__:
+        from . import providers
+    else:
+        import providers
+    extra=providers.load_providers()
+    allowed=set(SOURCES)|{v[1] for v in extra}
     now=datetime.now(KST).replace(microsecond=0)
     previous=json.loads(dest.read_text()) if dest.exists() else {}
-    active={x['id']:x for x in previous.get('items',[]) if (x.get('source') in SOURCES or x.get('registry')) and
+    active={x['id']:x for x in previous.get('items',[]) if (x.get('source') in allowed or x.get('registry')) and
             (now.date()-date.fromisoformat(x.get('end') or x.get('posted') or x['first'][:10])).days < 100}
     state,rows_registry=registry(active,now,previous,dest.with_name('directory.json'))
     active={k:v for k,v in active.items() if not v.get('registry')}
+    state['group']='공공데이터'
     states=[state]
     old=active.copy()
     with ThreadPoolExecutor(max_workers=5) as pool:
         for state,rows in pool.map(lambda kv:scan(kv,old,now),SOURCES.items()):
+            state['checked']=now.isoformat()
+            state['group']='민간·재단' if state['source'] in ('MBK장학재단','우양재단') else ('공공기관' if state['source']=='한국장학재단' else '대학')
             states.append(state)
             active.update({r['id']:r for r in rows})
+    more,items=providers.collect(extra,old,previous.get('sources',[]),now,force='--refresh-providers' in sys.argv)
+    states.extend(more)
+    active.update(items)
     active.update({r['id']:r for r in rows_registry})
-    if not any(s['count'] for s in states if s['source']!=REGISTRY):
+    if not any(s['count'] and s['checked']==now.isoformat() for s in states if s['source']!=REGISTRY):
         raise RuntimeError('No usable board. Keeping last published feed.')
     output={'version':1,'checked':now.isoformat(),'sources':states,'items':sorted(active.values(),key=lambda r:r['id'])}
     print(f'Feed: {len(active)} records, {sum(bool(v.get("end")) for v in active.values())} with deadlines')

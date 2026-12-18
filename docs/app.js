@@ -1,5 +1,6 @@
 import {clock,offset,status,combine,compare,sortBy,searchHit,hasProfile,pad,dayMs} from './core.mjs'
 import {icon} from './icons.mjs'
+import {providerKeys,makeDirectory,findProviders,metrics} from './providers.mjs'
 const $=sel=>document.querySelector(sel)
 const $$=sel=>[...document.querySelectorAll(sel)]
 const html=x=>String(x??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))
@@ -37,7 +38,7 @@ function badge(r){
   return `<span class="badge ${key===0?(urgent?'urgent':'open'):key===1?'future':'expired'}">${label}</span>`
 }
 function named(r){
-  const memo=r.auto?'<span class="auto">'+(r.registry?'공공데이터':'자동 수집')+'</span>':''
+  const memo=r.auto?'<span class="auto">'+(r.registry?'공공데이터':r.provider?'기관 원문':'자동 수집')+'</span>':''
   const extra=$('#matching').checked&&r.fit?.match?`<span class="fit">${r.fit.pass.length}개 일치</span>`:''
   return `${symbol(r)}<div class="name"><button class="titleBtn" data-open="${html(r.id)}">${html(r.title)}</button><div class="sub">${org(r)}${memo}${extra}</div></div>`
 }
@@ -88,9 +89,10 @@ function render(reset=false){
     for(const r of Object.values(saved)) if(!ids.has(r.id))set.push(r)
   }
   const all=set.map(r=>({...r,status:status(r,now),fit:compare(r,profile)}))
-  visible=all.filter(r=>((tab!=='saved'&&!(tab==='calendar'&&calendarSaved))||saved[r.id])&&(!active||r.fit.match)&&
+  visible=all.filter(r=>scoped(r)&&((tab!=='saved'&&!(tab==='calendar'&&calendarSaved))||saved[r.id])&&(!active||r.fit.match)&&
     (state==='전체'||(state==='마감 임박'?r.status.urgent:r.status.state===state))&&searchHit(r,filter)).sort(sortBy($('#sort').value))
   
+  selectedBar()
   $('#title').textContent=tabs[tab]
   $('#savedN').textContent=Object.keys(saved).length
   $('#profileBtn').classList.toggle('configured',hasProfile(profile))
@@ -107,6 +109,7 @@ function render(reset=false){
   $('#pager').innerHTML=tab==='calendar'?'':pagination(visible.length)
 }
 function resetFilters(){
+  chosen=null
   $('#search').reset()
   $('#matching').checked=$('#stem').checked=$('#outside').checked=false
   $('#sort').value='deadline'
@@ -120,7 +123,7 @@ function setExtra(yes){
   $('#extra').hidden=!yes
 }
 function goNav(key){
-  if(tab!==key){tab=key;resetFilters()}
+  if(tab!==key||chosen){tab=key;resetFilters()}
   if(key==='calendar'){focusDate=clock().today;month=focusDate.slice(0,7)}
   render(true)
 }
@@ -154,7 +157,7 @@ function openRow(id){
   current={...r,status:status(r)}
   const a=current, fit=compare(a,profile)
   const facts=[
-    a.gpa?Object.entries(a.gpa).map(([scale,v])=>v.toFixed(2)+' / '+scale).join(' 또는 ')+' 이상':'',
+    a.gpa?Object.entries(a.gpa).map(([scale,v])=>v.toFixed(2)+' / '+scale).join(' 또는 ')+' 이상'+(a.alternateScore?' 또는 '+a.alternateScore:''):'',
     a.income? a.income===10?'지원구간 제한 없음':'기존 '+a.income+'구간 이하':'',
     a.grades?a.grades.join('·')+'학년':'',a.stem?a.stemOnly?'이공계 대상':'이공계 관련':''
   ].filter(Boolean)
@@ -190,19 +193,161 @@ function ics(a){
   setTimeout(()=>URL.revokeObjectURL(aEl.href),5000)
 }
 
-function showSources(){
-  const d=$('#sourcesDlg'),ok=feed.sources.filter(s=>s.count>0).length
-  d.innerHTML=`<div class="modalTitle"><h2 id="sourceTitle">공고 수집 현황</h2>${closeBtn}</div>
-  <p class="light">${stamp(feed.checked)} KST 기준 · ${online?'공개 피드 연결':'저장된 데이터 사용'}${feed.partial?' · 일부 공고만 표시 중':''}</p>
-  <div class="facts"><div><b>수집처</b>${feed.sources.length}곳 중 ${ok}곳에서 대상 링크 확인</div><div><b>자동 수집</b>보관 공고 ${feed.items.length}건</div><div><b>원문 검토</b>${catalog.length}건</div></div>
-  <p>매시 17분에 수집하도록 예약되어 있습니다. 실행이 늦어질 수 있고, 게시판 차단이나 구조 변경 시 이전 공고를 유지합니다. 아래 건수는 최근 실행에서 수집한 항목 수입니다. 한국장학재단 월간 공공데이터는 하루 한 번 확인합니다.</p>
-  <p>대학별 추천 마감과 전형은 구분하고, 같은 전국 공고는 가능한 한 묶습니다. 첨부파일에만 있는 정보는 누락될 수 있습니다. 전국 모든 장학금이 포함되지는 않습니다.</p>
-  <div class="sources">${feed.sources.map(s=>`<div>${link(s.url,s.source)}<span class="${s.error?'muted':''}">${s.error?s.error==='대상 링크 미확인'?'대상 미확인':'수집 보류':s.count+'건'+(s.partial?' · 일부 본문 미확인':'')}</span></div>`).join('')}</div>
-  <div class="related">${link('https://github.com/harok7054-gif/Scholarship-Boarder/actions/workflows/collect.yml','자동 수집 기록')}${link('https://github.com/harok7054-gif/Scholarship-Boarder/issues/new','수집처 제안 및 오류 제보')}</div>`
-  showModal(d)
+let stars=read('orgStars',[]), chosen=null, registry=[], dir=[], dirPage=1, dirMode='all', registryReady=false, indexSaved=false, loadingIndex=false
+const PER_PAGE=6
+const dlg=$('#sourcesDlg')
+function scopeTitle(scope){return scope?.favorite?'관심 기관':scope?.name}
+function scoped(row){
+  if(!chosen)return true
+  const keys=providerKeys(row)
+  return chosen.favorite?keys.some(key=>stars.includes(key)):keys.includes(chosen.key)
+}
+function selectedBar(){
+  const box=$('#agencyFilter')
+  box.hidden=!chosen
+  if(!chosen){box.innerHTML='';return}
+  box.innerHTML=`<button id="reselect">${icon(chosen.favorite?'star':'campus',17)}${html(scopeTitle(chosen))} <span>관련 공고</span>${icon('down',15)}</button><button id="removeScope" aria-label="기관 선택 해제">${icon('x',17)}</button>`
+}
+function openScope(item){
+  dlg.close()
+  tab='list'
+  resetFilters()
+  chosen=item
+  render(true)
+  $('#results').scrollIntoView({behavior:'smooth',block:'start'})
+}
+function buildDirectory(){
+  dir=makeDirectory(feed.sources,registry,records,clock())
+  const tally=metrics(feed.sources)
+  $('#summary').innerHTML=`<div class="directoryFigures">
+    <div><b>${tally.all}</b><span>등록 수집처</span></div>
+    <div><b>${tally.notice}</b><span>직접 수집 성공</span></div>
+    <div><b>${tally.board+tally.info}</b><span>게시판·안내 확인</span></div>
+    <div><b>${tally.error}</b><span>수집 보류</span></div>
+    </div><div class="directoryNote">${stamp(feed.checked)} KST · ${feed.partial?'일부 공고 표시':online?'공개 데이터 연결':'저장본 사용'} · 공공데이터 ${tally.data}곳 별도 집계</div>`
+  drawDirectory()
+}
+function sourceStatus(r){
+  const s=r.source
+  if(!s)return '공공목록'
+  if(r.state==='error')return '수집 보류'
+  if(r.state==='notice')return '직접 수집 '+s.count+'건'
+  if(r.state==='data')return '공공데이터 '+s.count+'건'
+  if(r.state==='board')return '게시판 확인'
+  return '장학 안내 확인'
+}
+function sourceNote(r){
+  const s=r.source
+  if(!s)return ''
+  const errors={'URLError':'연결 실패','대상 링크 미확인':'모집 링크 미확인',TimeoutError:'응답 지연','수집 범위 제한':'접근 범위 제한',ValueError:'형식 미확인',ParserError:'내용 미확인','content type':'페이지 형식 미지원','redirect':'주소 변경'}
+  let error=s.error?(errors[s.error]||s.error):s.partial?'일부 확인 불가':''
+  return [error,stamp(s.checked||feed.checked).slice(5)+(s.error?' 시도':' 확인')].filter(Boolean).join(' · ')
+}
+function entry(r){
+  const s=r.source
+  const on=stars.includes(r.key)
+  const active=r.open>0
+  const label=sourceStatus(r)
+  const terms=$('#orgQuery').value.trim().toLowerCase().split(/\s+/).filter(Boolean)
+  const related=terms.length&&r.rows.find(x=>terms.every(t=>x.title.toLowerCase().includes(t)))
+  const notes=related?related.title:r.rows.length?r.rows[0].title:r.examples.length?'사업 예시 · '+r.examples.slice(0,2).join(', '):'현재 연결된 공고가 없습니다.'
+  return `<article class="provider">
+    <button type="button" data-star="${html(r.key)}" class="starBtn" aria-pressed="${on}" aria-label="${html(r.name)} 관심 기관 ${on?'해제':'저장'}" title="${on?'관심 기관 해제':'관심 기관 저장'}">${icon('star',22)}</button>
+    <div class="orgData"><div><strong>${html(r.name)}</strong><span>${html(r.group)}</span></div>
+      <div class="example" title="${html(notes)}">${html(notes)}</div>
+      <div class="orgDetails"><span class="orgState ${r.state}">${html(label)}</span>${html(sourceNote(r))}</div>
+    </div>
+    <div class="orgActions">${r.rows.length?`<button class="toPosts ${active?'active':''}" data-provider="${html(r.key)}" aria-label="${html(r.name)} 관련 공고 ${r.rows.length}건 보기">관련 공고 ${r.rows.length}건${active?`<span>접수 중 ${r.open}</span>`:''}</button>`:''}
+      ${s&&s.url&&(!s.error||!s.home)?link(s.url,r.state==='data'?'자료 출처':r.state==='info'?'기관 사이트':'게시판','providerLink'):''}
+    </div></article>`
+}
+function drawDirectory(reset=false){
+  if(reset)dirPage=1
+  const rows=findProviders(dir,{mode:dirMode,group:$('#orgGroup').value,filter:$('#orgFilter').value,keyword:$('#orgQuery').value,stars})
+  const max=Math.max(1,Math.ceil(rows.length/PER_PAGE))
+  dirPage=Math.min(max,Math.max(1,dirPage))
+  const start=(dirPage-1)*PER_PAGE
+  $('#sourceTitle').textContent=dirMode==='registered'?'공고 수집 현황':dirMode==='favorites'?'관심 기관':'장학재단 찾기'
+  $('#starTotal').textContent=stars.length
+  $$('[data-set]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===dirMode)))
+  $('#orgCount').textContent=rows.length.toLocaleString('ko-KR')+'곳'+(dirMode==='all'&&loadingIndex?' · 공공목록 불러오는 중':dirMode==='all'&&!registryReady?' · 수집처만 표시':dirMode==='all'&&indexSaved?' · 공공목록 저장본':'')
+  $('#orgAll').hidden=!stars.length||dirMode!=='favorites'
+  $('#orgAll').textContent='관심 기관 공고 모아보기'
+  $('#orgList').innerHTML=rows.length?rows.slice(start,start+PER_PAGE).map(entry).join(''):`<div class="orgEmpty">${dirMode==='favorites'&&!stars.length?'재단 이름 왼쪽의 별을 눌러 관심 기관을 저장하세요.':'조건에 맞는 기관이 없습니다. 검색어나 유형을 바꿔보세요.'}</div>`
+  $('#orgPager').innerHTML=max>1?`<button data-org-page="-1" aria-label="이전 기관" ${dirPage<=1?'disabled':''}>${icon('left',17)}</button>${dirPage} / ${max}<button data-org-page="1" aria-label="다음 기관" ${dirPage>=max?'disabled':''}>${icon('right',17)}</button>`:''
+  if(reset||max>1)$('#orgList').scrollTop=0
+}
+async function loadIndex(){
+  if(loadingIndex||registryReady&&!indexSaved)return
+  loadingIndex=true
+  drawDirectory()
+  try{
+    let index
+    try{
+      index=await data(url.replace('feed.json','directory.json')+'?day='+clock().today,5000)
+      indexSaved=false
+    }catch{
+      index=await data('./directory.json')
+      indexSaved=true
+    }
+    if(!Array.isArray(index.items)||!index.items.every(x=>typeof x.name==='string'&&Array.isArray(x.examples)))throw new Error()
+    registry=index.items
+    registryReady=true
+  }catch{
+    registryReady=registry.length>0
+  }finally{
+    loadingIndex=false
+    if(dlg.open)buildDirectory()
+  }
+}
+function showSources(mode='registered',keep=false){
+  if(!feed)return
+  dirMode=mode
+  dirPage=1
+  if(!keep){
+    $('#orgQuery').value=''
+    $('#orgGroup').value=''
+    $('#orgFilter').value=''
+    $('#orgHelp').open=false
+  }
+  buildDirectory()
+  showModal(dlg)
+  loadIndex()
+}
+function toggleStar(key){
+  const already=stars.includes(key)
+  stars=already?stars.filter(s=>s!==key):[...stars,key]
+  remember('orgStars',stars)
+  drawDirectory()
+  if(chosen?.favorite){if(!stars.length)chosen=null;render(true)}
+}
+$('#findProvider').onclick=()=>showSources('all')
+$('#orgQuery').oninput=()=>drawDirectory(true)
+$('#orgGroup').onchange=$('#orgFilter').onchange=()=>drawDirectory(true)
+$('#orgAll').onclick=()=>openScope({favorite:true})
+$('#orgReset').onclick=()=>showSources(dirMode)
+dlg.addEventListener('click',e=>{
+  const target=e.target.closest('button')
+  if(!target)return
+  const d=target.dataset
+  if(d.set)showSources(d.set)
+  if(d.orgPage){dirPage+=Number(d.orgPage);drawDirectory()}
+  if(d.star){
+    const top=$('#orgList').scrollTop
+    toggleStar(d.star)
+    $('#orgList').scrollTop=top
+    const btn=[...dlg.querySelectorAll('[data-star]')].find(x=>x.dataset.star===d.star)
+    btn?.focus({preventScroll:true})
+  }
+  if(d.provider){const r=dir.find(s=>s.key===d.provider);if(r)openScope({name:r.name,key:r.key})}
+})
+$('#agencyFilter').onclick=e=>{
+  if(e.target.closest('#removeScope')){chosen=null;render(true)}
+  if(e.target.closest('#reselect'))showSources(chosen?.favorite?'favorites':'all',true)
 }
 function rebuild(){
   records=combine(catalog,feed)
+  if(dlg.open)buildDirectory()
   loaded=true
   const old=Date.now()-Date.parse(feed.checked)>6*3600000
   $('#stamp').textContent=stamp(feed.checked)+(old?' 기준': ' 업데이트')
@@ -247,7 +392,7 @@ async function boot(){
     const [verified,backup]=await Promise.all([data('./catalog.json'),data('./feed.json')])
     catalog=verified
     const local=read('feed',null)
-    feed=valid(local)&&Date.parse(local.checked)>Date.parse(backup.checked)?local:backup
+    feed=valid(local)&&(Date.parse(local.checked)>Date.parse(backup.checked)||local.checked===backup.checked&&backup.partial&&!local.partial)?local:backup
     rebuild()
     refresh()
   }catch(error){
@@ -336,6 +481,7 @@ document.addEventListener('click',e=>{
   if(d.action==='ics')ics(current)
 })
 window.addEventListener('storage',e=>{
+  if(e.key==='sb:orgStars'){stars=read('orgStars',[]);if(dlg.open)drawDirectory();if(chosen?.favorite&&!stars.length)chosen=null}
   if(e.key==='sb:saved')saved=read('saved',{})
   if(e.key==='sb:profile'){profile=read('profile',{});if(!hasProfile(profile))$('#matching').checked=false}
   render()
@@ -349,6 +495,7 @@ function tick(){
   const now=clock()
   if(now.today!==lastTick.today||records.some(r=>status(r,lastTick).key!==status(r,now).key)){
     render()
+    if(dlg.open)buildDirectory()
     if($('#detail').open)openRow(current.id)
   }
   lastTick=now

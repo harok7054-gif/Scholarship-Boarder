@@ -7,6 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="대학생을 위한 전국 장학금 공고 모음. 재단과 대학 공고의 신청 기간, 장학 금액, 학점과 소득 기준을 비교하고 마감일을 저장하세요.">
 <title>Scholarship Boarder | 장학금 공고</title>
+<meta name="application-name" content="Scholarship Boarder v1.1">
 <link rel="icon" href="./brand.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
 <script type="module" src="./app.js"></script>
@@ -17,6 +18,7 @@
 <a class="brand" href="./"><img alt="" src="./brand.svg" width="39" height="38">Scholarship Boarder</a>
 <nav aria-label="메인 메뉴">
 <button data-nav="list" class="current">장학금 공고</button>
+<button id="findProvider" aria-haspopup="dialog"><i data-i="campus"></i>재단 찾기</button>
 <button data-nav="calendar"><i data-i="calendar"></i>마감 캘린더</button>
 <button data-nav="saved"><i data-i="bookmark"></i>저장한 공고 <span id="savedN">0</span></button>
 </nav>
@@ -40,7 +42,7 @@
 </div>
 <div class="extras" id="extra" hidden>
 <label>장학 유형<span class="select"><select name="type"><option value="">전체 유형</option><option>생활비</option><option>등록금</option><option>근로</option><option>복합지원</option><option>선택지원</option><option>기타</option></select></span></label>
-<label>운영 기관<span class="select"><select name="sector"><option value="">모든 기관</option><option>민간·재단</option><option>국가</option><option>대학</option><option>지자체</option></select></span></label>
+<label>운영 기관<span class="select"><select name="sector"><option value="">모든 기관</option><option>민간·재단</option><option>국가</option><option>대학</option><option>지자체</option><option>교외</option></select></span></label>
 <label>학교·지역 키워드<input type="search" name="area" placeholder="예시  경희대, 경남"></label>
 <label>최소 공시 금액 (만 원)<input type="number" name="amount" min="0" step="any" placeholder="단위별 표기액 기준"></label>
 <label>마감일 시작<input name="from" type="date"></label>
@@ -59,6 +61,7 @@
 </div>
 </section>
 <div id="notice" hidden></div>
+<div id="agencyFilter" hidden></div>
 <section id="results" aria-label="장학금 목록">
 <div class="toolbar">
 <div class="toolsLeft">
@@ -74,7 +77,7 @@
 <div id="matches" hidden></div>
 <div id="content"><div class="panel loading">공고를 불러오고 있습니다.</div></div><div id="pager"></div>
 </section>
-<footer><div>접수 일정은 한국 표준시 기준입니다. 학교별 추천 기한과 지원 자격은 반드시 원문에서 확인하세요.</div>
+<footer><div><b class="version">v1.1</b>접수 일정은 한국 표준시 기준입니다. 학교별 추천 기한과 지원 자격은 반드시 원문에서 확인하세요.</div>
 <div><button id="sources"><i data-i="database"></i>수집 현황</button><span></span><a href="https://github.com/harok7054-gif/Scholarship-Boarder" rel="noopener noreferrer" target="_blank">GitHub</a></div></footer>
 </main>
 <dialog id="profile" aria-labelledby="profileTitle">
@@ -95,7 +98,26 @@
 </form>
 </dialog>
 <dialog id="detail" aria-labelledby="detailTitle"></dialog>
-<dialog id="sourcesDlg" aria-labelledby="sourceTitle"></dialog>
+<dialog id="sourcesDlg" aria-labelledby="sourceTitle">
+<div class="modalTitle"><h2 id="sourceTitle">장학재단 찾기</h2><button aria-label="닫기" data-close><i data-i="x"></i></button></div>
+<div class="directoryTop">
+  <div id="summary"></div>
+  <div class="directoryTabs" role="group" aria-label="기관 목록">
+    <button data-set="all">전체 기관</button><button data-set="registered">수집 현황</button><button data-set="favorites"><i data-i="star"></i>관심 기관 <span id="starTotal"></span></button>
+  </div>
+  <div class="orgFilters"><label class="orgKey"><i data-i="search"></i><input id="orgQuery" type="search" autocomplete="off" aria-label="기관명 또는 장학금명" placeholder="기관명 또는 장학금명"></label>
+  <label class="select"><select id="orgGroup" aria-label="기관 분류"><option value="">모든 유형</option><option>민간·재단</option><option>지역재단</option><option>대학</option><option>공공기관</option><option>공공데이터</option><option>기타</option></select></label>
+  <label class="select"><select id="orgFilter" aria-label="공고 보유 및 수집 상태"><option value="">모든 상태</option><option value="open">접수 중 있음</option><option value="listed">관련 공고 있음</option><option value="notice">직접 수집 성공</option><option value="board">게시판·안내 확인</option><option value="error">수집 보류</option></select></label>
+  </div>
+  <div class="directoryLine"><span id="orgCount" aria-live="polite"></span><button id="orgAll"></button><button id="orgReset">초기화</button></div>
+</div>
+<div id="orgList"></div>
+<div id="orgPager"></div>
+<details id="orgHelp"><summary>수집 주기와 공고 수 안내</summary>
+<p>재단과 대학 게시판은 매시간 17분에 수집을 예약합니다. 추가 수집처에서 오류가 발생하면 약 6시간 후 재시도합니다. 게시판의 최근 모집 글을 확인한 곳만 직접 수집 성공으로 집계합니다. 자동으로 모집 글을 찾지 못한 곳은 게시판 및 장학 안내 확인 여부를 따로 표시합니다.</p>
+<p>‘관련 공고’에는 다른 대학의 추천 글과 공공데이터, 지난 공고도 포함됩니다. ‘공공목록’ 표시는 한국장학재단 자료에 수록된 운영기관이며 직접 수집처로 집계하지 않습니다. 사업 예시는 실제 접수 여부와 다를 수 있습니다. 학교별 기한과 첨부파일을 확인하세요.</p>
+<div class="related"><a href="https://www.data.go.kr/data/15028252/fileData.do" target="_blank" rel="noopener noreferrer">공공데이터 출처</a><a href="https://github.com/harok7054-gif/Scholarship-Boarder/actions/workflows/collect.yml" target="_blank" rel="noopener noreferrer">수집 기록</a><a href="https://github.com/harok7054-gif/Scholarship-Boarder/issues/new" target="_blank" rel="noopener noreferrer">수집처 제안</a></div></details>
+</dialog>
 <div id="toast" role="status" hidden></div>
 <noscript>공고를 검색하려면 자바스크립트를 켜세요.</noscript>
 </body>

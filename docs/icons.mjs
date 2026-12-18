@@ -1,4 +1,5 @@
 const paths={
+  star:'<path d="m12 2.9 2.8 5.86 6.44.94-4.65 4.54 1.1 6.42L12 17.61l-5.7 3.05 1.1-6.42L2.76 9.7l6.44-.94Z"/>',
   calendar:'<rect x="3" y="4.8" width="18" height="16" rx="2.5"/><path d="M7.5 3v4M16.5 3v4M3 10h18m-13.5 4h1m3 0h1m3 0h1m-9 3.4h1m3 0h1"/>',
   bookmark:'<path d="M6.8 3h10.4A1.8 1.8 0 0 1 19 4.8v16L12 16l-7 4.8v-16A1.8 1.8 0 0 1 6.8 3Z"/>',
   user:'<circle cx="10" cy="7" r="3.7"/><path d="M3 20v-1a6.8 5 0 0 1 12-3.2M19 13v2m0 4v2m-4-4h1.5m5 0H23"/><circle cx="19" cy="17" r="2.6"/>',

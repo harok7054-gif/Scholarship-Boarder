@@ -2,6 +2,9 @@
 
 대한민국 대학생을 위한 장학 공고 모니터입니다. 이공계와 교외 장학금을 빠르게 찾고, 학교별 접수 기한과 지급 단위를 비교할 수 있습니다.
 
+![Uploading image.png…]()
+
+
 [공고 검색](https://harok7054-gif.github.io/Scholarship-Boarder/) · [자동 수집 실행 기록](https://github.com/harok7054-gif/Scholarship-Boarder/actions/workflows/collect.yml) · [공개 데이터](https://github.com/harok7054-gif/Scholarship-Boarder/blob/live/feed.json)
 
 ## 사용하는 법

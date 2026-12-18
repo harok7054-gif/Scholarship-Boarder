@@ -1,0 +1,920 @@
+{
+ "version": 1,
+ "checked": "2026-12-18T16:04:44+09:00",
+ "sources": [
+  {
+   "source": "한국장학재단",
+   "url": "https://www.kosaf.go.kr/ko/notice.do",
+   "count": 0,
+   "error": "대상 링크 미확인"
+  },
+  {
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do",
+   "count": 14
+  },
+  {
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship",
+   "count": 9
+  },
+  {
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do",
+   "count": 13
+  },
+  {
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/list.do?menuNo=12300032",
+   "count": 9
+  },
+  {
+   "source": "가천대",
+   "url": "https://www.gachon.ac.kr/kor/1146/subview.do",
+   "count": 0,
+   "error": "URLError"
+  },
+  {
+   "source": "동아대",
+   "url": "https://www.donga.ac.kr/academics/scholarship/notices",
+   "count": 0,
+   "error": "ValueError"
+  },
+  {
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do",
+   "count": 21
+  },
+  {
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/index.do",
+   "count": 14
+  },
+  {
+   "source": "동국대",
+   "url": "https://www.dongguk.edu/article/JANGHAKNOTICE/list",
+   "count": 0,
+   "error": "대상 링크 미확인"
+  }
+ ],
+ "items": [
+  {
+   "id": "02c8de929cf1d085",
+   "title": "[교내] 2027학년도 1학기 대학배정(진리)장학금 신청 안내(~1.17)",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=79269&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-16",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-17",
+   "type": "생활비"
+  },
+  {
+   "id": "05f6b8da875598a7",
+   "title": "2027학년도 소망교회 소망장학생 모집 안내",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12707/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00"
+  },
+  {
+   "id": "061aeb4d5492a1c1",
+   "title": "2027학년도 제14기 운해장학재단 장학생 선발 안내",
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship?bbsidx=13060&bm=v",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-10",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "09da2e53ebae5736",
+   "title": "2027학년도 1학기 국가장학금 1차 신청 안내",
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship?bbsidx=13036&bm=v",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-23",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "sector": "국가"
+  },
+  {
+   "id": "0af56e14891a2a14",
+   "title": "(12.17.마감)2025년 하반기 사랑의열매-바로바로론 사랑나눔 장학생 모집 안내",
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship?bbsidx=13055&bm=v",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-08",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2026-12-17"
+  },
+  {
+   "id": "0c21948419e201e0",
+   "title": "2027년 제40기 용운장학재단 용운장학생 모집",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12718/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "14db5354b0a47a8a",
+   "title": "서울 [서울C] 2027학년도 (재)인산장학문화재단 장학생 선발 안내 (~12/23까지)",
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=562564&menuNo=12300032",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-11",
+   "end": "2026-12-23",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "173f5cfb5469cf87",
+   "title": "공통 2027년도 제14기 운해장학생 선발 안내 (~12월 20일(일))",
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=561903&menuNo=12300032",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-16",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2026-12-20",
+   "amount": 800.0,
+   "money": " 800만 원"
+  },
+  {
+   "id": "192902db7c400378",
+   "title": "2027학년도 1학기 국가장학금 1차 신청 안내 [※재학생은 반드시 1차 신청]",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12637/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "sector": "국가"
+  },
+  {
+   "id": "249cee38c4c0da2c",
+   "title": "2026년도 통영시 저소득 대학생 장학금 지원대상자 선발 공고(11. 2.~11. 23.)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=534754&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-29",
+   "end": "2026-11-23",
+   "start": "2026-11-02"
+  },
+  {
+   "id": "27ba1b782e9a8b40",
+   "title": "[한국장학재단] 2027학년도 1학기 국가근로장학사업 1차 학생 신청 기간 안내",
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship?bbsidx=13050&bm=v",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-02",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "sector": "국가"
+  },
+  {
+   "id": "2a8989c59904938a",
+   "title": "하반기 은평구민 장학생 선발 공고(~10. 28.)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=533903&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-08",
+   "end": "2026-10-28"
+  },
+  {
+   "id": "2a9490db1051be5c",
+   "title": "[교외] 2027년도 제35기 세아해암 장학생 신청 안내(~12/11)",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=79030&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-30",
+   "end": "2026-12-11",
+   "sector": "교외"
+  },
+  {
+   "id": "2df2d11dcd39f728",
+   "title": "공통 2027년도 제10기 KC미래장학재단 학부 장학생 모집 안내 (~12월 18일)(수정)",
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=560090&menuNo=12300032",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-16",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2026-12-18",
+   "income": 9,
+   "amount": 400.0,
+   "money": "학기당 400만 원",
+   "type": "생활비",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "2fe9dfd720b36d97",
+   "title": "[교외] 2027년 1학기 청년창업농장학생 선발 안내",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=79044&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-30",
+   "sector": "교외"
+  },
+  {
+   "id": "33009a0918e0ff8b",
+   "title": "[학부] 2027-2028 중국 정부초청 장학생 선발 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368171&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-25"
+  },
+  {
+   "id": "380ca32d19072ff5",
+   "title": "[공지] 2027년 청년역량개발 장학지원사업 일본어학연수 장학생 모집 안내",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=79115&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-03",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-02-26",
+   "start": "2026-12-01"
+  },
+  {
+   "id": "3c16470a7e06b099",
+   "title": "등록금외지원 2026년 하반기 바로크레디트대부(바로바로론) 사랑나눔장학금 장학생 모집 공고",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12700/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-04",
+   "type": "등록금"
+  },
+  {
+   "id": "4011251e5d8f59e1",
+   "title": "[학부] 2027학년도 제1학기 한국장학재단 국가근로 장학금 신청 안내(1차)",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368056&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-24",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-07",
+   "time": "18:00",
+   "start": "2026-11-24",
+   "begin": "09:00",
+   "sector": "국가"
+  },
+  {
+   "id": "433af1ef7d04e2a2",
+   "title": "공통 2027 DB김준기문화재단 장학생 드림리더 4기 모집 안내",
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=563047&menuNo=12300032",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-15",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "44e33f03b64deb20",
+   "title": "2027년도 재일한국인본국투자협회 장학생 모집 공고",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12685/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00"
+  },
+  {
+   "id": "455db3ffabe5a89e",
+   "title": "2026-2학기 한국장학재단 푸른등대 기부장학금(2차) 신청안내(10. 22.~11. 12. 18시)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=534545&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-26",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "4ee5e2575562a4ca",
+   "title": "2027년 (재)협성문화재단 협성장학생 선발 안내(12. 14.~2027. 1. 4.)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=537537&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-01",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-04",
+   "start": "2026-12-14",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "550023c2a8ade477",
+   "title": "2026-2학기 국가근로장학금 신규장학생 운영 안내(대체선발)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=538143&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "sector": "국가"
+  },
+  {
+   "id": "573897256d665ac3",
+   "title": "[공지] [교외] 2027년 봉앤설 선순환장학금 선발 안내",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=79268&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-16",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-08",
+   "time": "23:59",
+   "sector": "교외"
+  },
+  {
+   "id": "57b9c3e6388425b1",
+   "title": "[교외] 미래 건설교통신기술인 장학사업 신청(~11/18)",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=78726&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-16",
+   "end": "2026-11-18",
+   "sector": "교외"
+  },
+  {
+   "id": "5935906f347a9d1f",
+   "title": "2026학년도 2학기 청춘공감생활비지원장학금 신청 안내",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12748/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "type": "생활비"
+  },
+  {
+   "id": "5bc517fbc30ea648",
+   "title": "[학부] 2027년 중국정부초청 장학생 어학연수과정 대상자 선발 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368211&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-27"
+  },
+  {
+   "id": "5e4700d9f88b53a5",
+   "title": "2026년 전북특별자치도 지역정착(토박이) 장학생 선발 안내(10. 12.~10. 19. 18시)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=533387&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-09-28"
+  },
+  {
+   "id": "63aba530f574c1a9",
+   "title": "2027-2028 이스라엘 정부초청 장학생 선발 안내",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=535236&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-09"
+  },
+  {
+   "id": "651c6fbe759a41e0",
+   "title": "2026년 국민대학교 동문교수회 생활비지원 장학생 선발 안내",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12675/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "type": "생활비"
+  },
+  {
+   "id": "675c456a9b728adf",
+   "title": "[학부] [삼성드림클래스] 2027년 대학생멘토 장학금 선발 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368390&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-07"
+  },
+  {
+   "id": "70a3f72794660f71",
+   "title": "2027학년도 관정이종환교육재단 신규 장학생 선발 안내",
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship?bbsidx=13021&bm=v",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-05",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "72a3a9b9c56c90e5",
+   "title": "공통 2027년 봉앤설 선순환장학금 선발 공고",
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=562978&menuNo=12300032",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-15"
+  },
+  {
+   "id": "74012de742ee0bda",
+   "title": "[학부] 제18기 OK배정장학재단 장학생 선발 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368419&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-08",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "754ea0d68ef41474",
+   "title": "[교내] 2026학년도 2학기 신문고 장학금 신청 안내(~11/20)",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=78585&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-09",
+   "end": "2026-11-20"
+  },
+  {
+   "id": "776f4da0e329ca81",
+   "title": "2027년도 한국지도자육성장학재단 신규 장학생 모집 안내(~11. 10.)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=534537&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-26",
+   "end": "2026-11-10",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "77f80b53e742c593",
+   "title": "[대학원] 2027-1학기 일반대학원 박사학위과정 ‘해외연구(논문집필) 장학금’ 신청 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368546&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-07",
+   "time": "17:00",
+   "start": "2027-01-04"
+  },
+  {
+   "id": "78bef954319f74dd",
+   "title": "[대학원] 2027학년도 1학기 대학원 ‘이화복지I’ 장학금 신청 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368549&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-08",
+   "start": "2026-01-04",
+   "amount": 100.0,
+   "money": " 100만 원"
+  },
+  {
+   "id": "7e45a9a080ef32d2",
+   "title": "[학부] 2027년도 1학기 세아해암학술장학재단 장학금 신청안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368519&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-14",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "83636cb4d277b47e",
+   "title": "[필독] 2026학년도 2학기 국가근로장학사업 / 대학생 청소년교육지원사업 안내",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=529163&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "sector": "국가"
+  },
+  {
+   "id": "8c9779b218bc5d68",
+   "title": "2027학년도 1학기 국가근로장학금 1차 통합신청안내",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12649/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "sector": "국가"
+  },
+  {
+   "id": "8fc68b1fb3d47d37",
+   "title": "[공지] [교외] 2027-2028 이스라엘 정부초청 장학생 선발(~1/15)",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=78601&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-10",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-15",
+   "type": "생활비",
+   "sector": "교외"
+  },
+  {
+   "id": "99e69cdb6cb55cf2",
+   "title": "등록금외지원 2026년 재단법인 국민대학교 해공장학회 생활비지원 특별장학생 선발 안내(~12/6까지)",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12686/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-02",
+   "end": "2026-12-06",
+   "type": "생활비",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "9f5be51927496f06",
+   "title": "2027년도 선암장학재단 장학생 선발 요강",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12747/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "9f611fa9434fb1e4",
+   "title": "등록금외지원 2026학년도 2학기 국가근로장학금 희망근로기관 5차신청 및 선발안내",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12673/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-30",
+   "type": "등록금",
+   "sector": "국가"
+  },
+  {
+   "id": "a06bf356b1e970e9",
+   "title": "[교외] 2026학년도 통영시 저소득 대학생 장학금 신청 안내",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=77815&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-29",
+   "sector": "교외"
+  },
+  {
+   "id": "a0af0317a69d20a0",
+   "title": "2027년 브루나이 정부초청(BDGS) 장학생 선발 안내",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=538356&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-16",
+   "detailAt": "2026-12-18T16:04:44+09:00"
+  },
+  {
+   "id": "a951b435ad231903",
+   "title": "2027년 1학기 농림축산신품부 한국농어촌희망재단 청년창업농장학금 신청 안내",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12672/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "sector": "민간·재단"
+  },
+  {
+   "id": "ad92b29857980d33",
+   "title": "유하푸른재단 2027년도 제10기 장학생 선발 안내",
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship?bbsidx=13030&bm=v",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-16",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "af90602b5ff2ea4f",
+   "title": "2026-2학기 대학생 청소년교육지원사업 신규장학생 활동 안내(추가모집: 10.12.~10.23.)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=533819&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-07",
+   "end": "2026-10-23",
+   "start": "2026-10-12"
+  },
+  {
+   "id": "b581d8b71b1380e1",
+   "title": "[공지] [교외] [교외] 2027년 브루나이 정부초청 장학생 선발 안내 (~2/15)",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=79287&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-17",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-02-15",
+   "type": "생활비",
+   "sector": "교외"
+  },
+  {
+   "id": "b668ca84ec137ca0",
+   "title": "등록금외지원 2027년도 제14기 운해장학재단 장학생 선발요강 및 신청안내문",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12682/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-02",
+   "type": "등록금",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "b70cf8d263323eff",
+   "title": "2026-2학기 국가근로장학금 추가신청안내(3차)_동계방학집중근로만 가능(10. 21. 9시~10. 29. 18시)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=534536&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-26",
+   "sector": "국가"
+  },
+  {
+   "id": "ba4e94652d697ee4",
+   "title": "2026학년도 2학기 가족장학금 신청안내(~11. 13.(금)까지)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=533578&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-01",
+   "end": "2026-11-13"
+  },
+  {
+   "id": "c4f9404798167439",
+   "title": "한국농어촌희망재단 2027-1학기 청년창업농장학금 신청 안내(12. 1.~1. 5.)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=536029&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-24",
+   "end": "2027-01-05",
+   "start": "2026-12-01",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "c8d62719bd9af601",
+   "title": "(~2026.12.03.) 2026년 (재)청로장학재단 제7기 장학생 선발 안내",
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship?bbsidx=13043&bm=v",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-25",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2026-12-03",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "ca40a25cc839c82a",
+   "title": "[학부] 2027학년도 1학기 한국장학재단 국가장학금 1차 신청 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368029&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-24",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-07",
+   "time": "18:00",
+   "start": "2026-11-24",
+   "begin": "09:00",
+   "sector": "국가"
+  },
+  {
+   "id": "ca6600bde683e490",
+   "title": "[교외] (재)양천장학회 2026학년도 후기「학업지원 특별장학금」신청 안내(~11/23)",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=78837&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-18",
+   "end": "2026-11-23",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "cd6cc06a5d11d9c0",
+   "title": "2027-1학기 국가장학금 신청 기간( 11/24 화 9시~1/7 목 18시 )",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=535781&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-07",
+   "sector": "국가"
+  },
+  {
+   "id": "d0f4c39abe2b4d0e",
+   "title": "[한국농어촌희망재단] 2026년 2학기 청년창업농장학금 신청 안내",
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship?bbsidx=13045&bm=v",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-26",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "d11cc120f54282dd",
+   "title": "한국장학재단/전북대학교 주관 2026년 동계 파란사다리 파견 프로그램 추가 선발 안내",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=533590&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-01",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "d224df9bc7b1b964",
+   "title": "미래 건설교통신기술인 장학사업 신청 안내(~11. 18.)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=535468&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-13",
+   "end": "2026-11-18"
+  },
+  {
+   "id": "d5010b079bf2af90",
+   "title": "[학부] 2027학년도 1학기 이화복지 장학금 1차 신청 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368032&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-16",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-15",
+   "time": "17:00",
+   "start": "2026-12-16",
+   "begin": "09:00"
+  },
+  {
+   "id": "d650e8500f3d7966",
+   "title": "[교외] 문우림 제6기 장학생 선발안내",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=78650&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-11",
+   "sector": "교외"
+  },
+  {
+   "id": "d689f0c4c52cccfc",
+   "title": "공통 2027학년도 20기 MBK장학생 선발 안내",
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=563284&menuNo=12300032",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-17",
+   "detailAt": "2026-12-18T16:04:44+09:00"
+  },
+  {
+   "id": "d6f7a66426ef0552",
+   "title": "2026년 2학기 선원가족 장학생 선발 안내(9. 1.~10. 30.)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=534546&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-26",
+   "end": "2026-10-30",
+   "start": "2026-09-01"
+  },
+  {
+   "id": "d8e88d554506e323",
+   "title": "2027년 봉앤설 선순환장학금 엘리멘탈 트랙 장학생 모집",
+   "source": "국민대",
+   "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12738/view.do",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00"
+  },
+  {
+   "id": "dba695c3d54f98e3",
+   "title": "[학부] 2027 협성장학생 선발 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368351&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "dd7a80ef804c1975",
+   "title": "[대학원] 2027-1학기 일반대학원 ‘우월김활란21세기 장학금’ 신청 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368279&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-07",
+   "start": "2027-01-04"
+  },
+  {
+   "id": "de3e4af9500a8bc4",
+   "title": "2026학년도 2학기 장학사정관제장학금 신청안내(~12. 11.(금)까지)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=535315&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-09",
+   "end": "2026-12-11"
+  },
+  {
+   "id": "e2212b808a09f781",
+   "title": "대산농촌재단 대산장학생 선발 안내(~11. 11.)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=533795&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-10-07",
+   "end": "2026-11-11",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "e67a5b6d69653db6",
+   "title": "[대학원] 2027-2028 중국 정부초청 장학생 선발 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368444&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-25"
+  },
+  {
+   "id": "e6fb58cad82d13ce",
+   "title": "2027학년도 1학기 국가근로장학금 1차 신청 안내(11. 24. 9시~27. 1. 7. 18시)",
+   "source": "전주대",
+   "url": "https://engin.jj.ac.kr/jj/community/notice03.do?articleNo=535894&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-07",
+   "time": "18:00",
+   "sector": "국가"
+  },
+  {
+   "id": "ec093a3a0682aae2",
+   "title": "공통 2027년도 백암복지재단 주거지원장학생(특화형매입임대주택 입주자) 모집",
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=562974&menuNo=12300032",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-15",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "edfbf99fcf741111",
+   "title": "2027학년도 1학기 교내장학금 신청 안내",
+   "source": "서울대 농생대",
+   "url": "https://cals.snu.ac.kr/board/scholarship?bbsidx=13035&bm=v",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-23"
+  },
+  {
+   "id": "f3085fc4252f66ab",
+   "title": "[학부] 엔젤루트국제교류장학회 교육청 안내 사업 일본어학연수 장학생 선발 안내",
+   "source": "이화여대",
+   "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do?articleNo=368295&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-01",
+   "sector": "민간·재단"
+  },
+  {
+   "id": "f599597e81ba7d59",
+   "title": "2026년 IELTS 도전 장학생 선발 안내",
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=563171&menuNo=12300032",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-16",
+   "detailAt": "2026-12-18T16:04:44+09:00"
+  },
+  {
+   "id": "fc1cbdf6497a5e16",
+   "title": "[공지] [국가] [한국장학재단] 2027년 1학기 국가장학금 1차 신청 안내(~1/7)",
+   "source": "연세대 미래",
+   "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do?articleNo=78757&mode=view",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-11-17",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "end": "2027-01-07",
+   "sector": "국가"
+  },
+  {
+   "id": "fec59486d0942d97",
+   "title": "공통 2027년 브루나이 정부초청(BDGS) 장학생 선발 안내",
+   "source": "경희대",
+   "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/view.do?boardId=563183&menuNo=12300032",
+   "first": "2026-12-18T16:04:44+09:00",
+   "auto": true,
+   "posted": "2026-12-16",
+   "detailAt": "2026-12-18T16:04:44+09:00",
+   "type": "생활비"
+  }
+ ]
+}

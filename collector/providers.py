@@ -29,7 +29,7 @@ EXCLUDE=re.compile(r'초등학생|중학생|고등학생|고교생|고교장학�
 BAD_SITE=re.compile(r'도메인.{0,8}(?:판매|만료|파킹)|도박사이트|카지노사이트|실시간바카라|domain for sale|buy this domain|웹호스팅 서비스가 만료',re.I)
 STRIP=re.compile(r'[\s·•ㆍ_.,()\-·\[\]【】/]+')
 STAMP=re.compile(r'(?<!\d)(20\d\d|\d\d)[./년-]\s*(\d{1,2})[./월-]\s*(\d{1,2})(?!\d)')
-ARCHIVE='2026-12-v1'
+ARCHIVE='2026-12-v2'
 
 def load_providers(path=None):
     rows=[]
@@ -103,7 +103,12 @@ def parts(tree,root,base,today):
         if STAMP.search(label) or c.DETAIL.search(dest) or re.search(r'[?&](?:no|uid|idx|seq|id|bidx|vid|num|nttId|postId)=\d+|/notice/\d+',dest,re.I):
             if PAGE.search(token) or '공지' in token:
                 board=True
-        if not PAGE.search(token) or not c.ENTRY.search(token) or c.IGNORE.search(token):
+        discipline=re.sub(r'장학관|장학숙|장학재단|장학연구재단|장학문화재단|장학회|장학금기부','',token)
+        if not PAGE.search(discipline) or not c.ENTRY.search(token) or c.IGNORE.search(token):
+            continue
+        if re.search(r'공고마감|^\s*(?:마감|종료|완료)|선정발표|[차종]발표|대학원장학생|학자금대출|자선금|업그레이드|장학금지급|기숙사입사|수상자|오디션|장학생[가-힣]*네트워크|초중고생|감사글|임용|마감되었습니다|지급완료|최종발표|활동보고',token) or re.match(r'^\s*[\[【(]\s*(?:모집)?마감',label):
+            continue
+        if re.search(r'고등학생|고교생|중학생|초등학생|고교장학생|고등학교|초중고|중고등학생|중고생|대학원생',token) and not re.search('대학생|학부생|대학장학생|대학신입생',token):
             continue
         if EXCLUDE.search(token) and not re.search('대학생|대학부|학부생|대학장학',token):
             continue
@@ -117,14 +122,22 @@ def parts(tree,root,base,today):
             continue
         if not posted and not re.search(r'선발|모집|공고|선정',token):
             continue
+        if not posted and max(years,default=0)<=today.year and today.month>=4:
+            continue
+        if posted and years and max(years)<today.year:
+            continue
         if not posted and years=={today.year} and today.month>8 and re.search(r'상반기|1학기',token):
             continue
         if years and max(years)<today.year-1:
             continue
+        label=re.sub(r'^(?:아랫글|윗글|다음글|이전글|다음 글|이전 글|보도자료)\s*[:：]?\s*','',label).strip()
+        if len(label)%2 and label[:len(label)//2]==label[len(label)//2+1:]:
+            label=label[:len(label)//2]
         title=re.sub(r'^[\s\d]{1,4}\s+(?=\[|20\d\d)|^\s*(?:NEW|공지)\s*(?=\[|20\d\d)','',label)
         title=re.sub(r'\s*(?:Read More|자세히 보기|더보기|바로가기|새 글|새창 열림|NEW|\d+회)\s*$','',title,flags=re.I)
         if posted:
             title=re.sub(r'\s*'+str(posted).replace('-',r'[./-]')+r'\.?\s*$','',title)
+        title=re.sub(r'^(?:공지|공고)?\s*20\d\d[.\-/]\d\d[.\-/]\d\d\.?\s+', '', title)
         if len(title.strip())<9:
             continue
         targets[dest]=(title.strip()[:155],posted)
@@ -137,6 +150,8 @@ def why(exc):
         if 'timed out' in str(exc.reason).lower():
             return '응답 지연'
         return '연결 실패'
+    if isinstance(exc,ValueError) and str(exc)=='no usable content':
+        return '본문 미확인'
     if isinstance(exc,TimeoutError):
         return '응답 지연'
     return c.error_message(exc)
@@ -150,7 +165,7 @@ def fetch(provider,old,now,prior,force=False):
     records=[]
     began=time.monotonic()
     try:
-        client=c.Client(site,timeout=7,window=37)
+        client=c.Client(site,timeout=10,window=40)
         base=site
         candidates={}
         seen=set()
@@ -162,6 +177,14 @@ def fetch(provider,old,now,prior,force=False):
             seen.add(base)
             try:
                 raw=client.read(base)
+                if pos==0 and len(raw)<16000:
+                    # Several Korean public sites use a literal client-side landing path.
+                    destination=re.search(r"""(?:\b(?:window\.)?location(?:\.href)?\s*=\s*|\blocation\.replace\(\s*|<meta[^>]+?\burl\s*=\s*)['"]?([./a-zA-Z0-9_-]{1,110})['"]""",raw,re.I)
+                    if destination:
+                        route=public_url(site,client.last_url,destination[1])
+                        preview=html.fromstring(raw)
+                        if route and route!=client.last_url and not preview.xpath('//a[@href]') and not re.search('error|로그인|접근.*제한',raw,re.I):
+                            raw=client.read(route)
                 actual=client.last_url
                 seen.add(actual)
                 tree=html.fromstring(raw)
@@ -194,7 +217,12 @@ def fetch(provider,old,now,prior,force=False):
         if not scholarship:
             state['error']='장학 안내 미확인'
         budget=2
+        labels=set()
         for url,(title,posted) in list(found.items())[:18]:
+            label=STRIP.sub('',title)
+            if label in labels:
+                continue
+            labels.add(label)
             uid=sha256(url.encode()).hexdigest()[:16]
             prev=old.get(uid,{})
             if prev.get('title')==title and prev.get('detailAt') and now-datetime.fromisoformat(prev['detailAt'])<timedelta(hours=24):
@@ -203,6 +231,11 @@ def fetch(provider,old,now,prior,force=False):
             desc=''
             row=dict(id=uid,title=title,url=url,org=name,source=name,provider=True,first=prev.get('first',now.isoformat()),
                      auto=True,sector=KINDS[category])
+            if category=='대학':
+                row['school']=name.split()[0]
+                if (org:=re.search(r'[a-zA-Z가-힣]{2,16}(?:문화재단|장학재단|장학회|재단)',title)):
+                    row['org']=org[0].removeprefix('재단법인')
+                    row['sector']='민간·재단'
             if posted:
                 row['posted']=str(posted)
             if budget and time.monotonic()-began<29:

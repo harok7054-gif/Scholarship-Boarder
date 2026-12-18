@@ -245,7 +245,7 @@ def body(raw):
     tree = html.fromstring(raw)
     for elem in tree.xpath('//del|//s|//strike|//script|//style|//header|//footer|//nav|//aside|//noscript|//form[@role="search"]'):
         elem.drop_tree()
-    for selector in ('//*[contains(@class,"fr-view") or contains(@class,"artclView") or contains(@class,"b-con-box") or contains(@class,"view-con") or contains(@class,"board-view-content") or contains(@class,"view_cont") or contains(@class,"b-content-box") or contains(@class,"board-view-contents") or contains(@class,"kboard-content") or contains(@class,"view-content") or contains(@class,"b-con")]', '//article','//main'):
+    for selector in ('//*[contains(@class,"fr-view") or contains(@class,"artclView") or contains(@class,"b-con-box") or contains(@class,"view-con") or contains(@class,"board-view-content") or contains(@class,"view_cont") or contains(@class,"b-content-box") or contains(@class,"board-view-contents") or contains(@class,"kboard-content") or contains(@class,"view-content") or contains(@class,"b-con")]', '//*[contains(@class,"view_content") or @id="bo_v_con" or @id="boardContent" or contains(@class,"board_txt") or contains(@class,"board_view") or contains(@class,"view_cont") or contains(@class,"board-view") or contains(@class,"se-main-container") or contains(@class,"board-contents") or contains(@class,"viewContent") or contains(@class,"view_tit_cont")]', '//article','//main'):
         items = tree.xpath(selector)
         if items:
             block = max(items,key=lambda it:len(text_of(it)))
@@ -473,6 +473,9 @@ def main(dest):
             (now.date()-date.fromisoformat(x.get('end') or x.get('posted') or x['first'][:10])).days < 100}
     state,rows_registry=registry(active,now,previous,dest.with_name('directory.json'))
     active={k:v for k,v in active.items() if not v.get('registry')}
+    # On rule migrations re-evaluate announcements from the previous pilot.
+    legacy={s['source'] for s in previous.get('sources',[]) if s.get('home') and s.get('rule')!=providers.ARCHIVE}
+    active={k:v for k,v in active.items() if not (v.get('provider') and v.get('source') in legacy)}
     state['group']='공공데이터'
     states=[state]
     old=active.copy()

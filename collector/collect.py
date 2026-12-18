@@ -18,12 +18,20 @@ KST = ZoneInfo('Asia/Seoul')
 BOT = 'ScholarshipBoarder'
 UA = BOT + '/1.0 (+https://github.com/harok7054-gif/Scholarship-Boarder)'
 SOURCES = {
+    'MBK장학재단': 'https://www.mbkscholars.org/kor/support/selection_list.html',
+    '우양재단': 'https://www.wooyang.org/News/',
+    '국립순천대': 'https://www.scnu.ac.kr/SCNU/na/ntt/selectNttList.do?bbsId=4489&mi=8692',
+    '아주대': 'https://education.ajou.ac.kr/kr/ajou/notice_scholarship.do',
+    '유원대': 'https://www.u1.ac.kr/u1/community/scholarship.do',
+    '연세대 전기전자': 'https://yfl.yonsei.ac.kr/ee/community/academic_notice.do',
+    '서울대 학부대학': 'https://snuc.snu.ac.kr/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/',
+    '서울대 공대 산업공학': 'https://ie.snu.ac.kr/notice/',
+    '경상국립대': 'https://www.gnu.ac.kr/main/na/ntt/selectNttList.do?mi=1376',
     '한국장학재단': 'https://www.kosaf.go.kr/ko/notice.do',
     '이화여대': 'https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do',
     '서울대 농생대': 'https://cals.snu.ac.kr/board/scholarship',
     '연세대 미래': 'https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do',
     '경희대': 'https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/list.do?menuNo=12300032',
-    '가천대': 'https://www.gachon.ac.kr/kor/1146/subview.do',
     '동아대': 'https://www.donga.ac.kr/academics/scholarship/notices',
     '전주대': 'https://engin.jj.ac.kr/jj/community/notice03.do',
     '국민대': 'https://www.kookmin.ac.kr/user/kmuNews/notice/7/index.do',
@@ -34,7 +42,7 @@ TARGET = re.compile(r'장학|장려금|학업지원금|학비지원|학자금지
 ENTRY = re.compile(r'모집|선발|신청|추천|선정|접수|지원사업|추가\s*공고|지원\s*공고|공모')
 FULL = re.compile(r'(?<!\d)(20\d\d|\d\d)[.\-/]\s*(\d{1,2})[.\-/]\s*(\d{1,2})(?!\d)')
 DAY = re.compile(r'(?<!\d)(?:(20\d{2}|\d{2})\s*[년./-]\s*)?(\d{1,2})\s*[월./-]\s*(\d{1,2})(?!\d)\s*(?:일|\.)?\s*(?:\([월화수목금토일]\))?\s*(?:(\d{1,2})(?::(\d\d)|시(?:\s*(\d\d?)분)?))?')
-DETAIL = re.compile(r'articleNo=|bbsidx=|boardId=|seqNo=|artclView|/detail/|/view\.do|/article/bbs-|wr_id=|mode=view|/view/|/notice/7/\d+', re.I)
+DETAIL = re.compile(r'detail\.html\?id=|mod=document|nttSn=|articleNo=|bbsidx=|boardId=|seqNo=|artclView|/detail/|/view\.do|/article/bbs-|wr_id=|mode=view|/view/|/notice/7/\d+', re.I)
 
 
 def norm(s):
@@ -60,21 +68,25 @@ def day_value(m, base):
 def dates(title, description, base):
     # Only read a deadline in an explicit application context or a tilde in a title.
     for line in [title] + description.splitlines():
-        if line != title and (not re.search('접수|신청|제출기간|지원기간|서류 제출', line)
+        if len(line)>480 or re.search('발표일|서류제출 및 가구원|이후 일자|연장 전',line):
+            continue
+        if line != title and (not re.search(r'접수|신청|제출\s*(?:기간|기한)|지원\s*기간|서류 제출', line)
                               or re.search('추천기한|합격|발표|대학에서|재단으로|학교에서|면접|동의기간', line)):
             continue
         hits = list(DAY.finditer(line))
         if not hits:
             continue
-        for j, m in enumerate(hits):
+        for j, m in reversed(list(enumerate(hits))):
             pre = line[:m.start()].rstrip()
-            if not (re.search(r'[~∼～]|(?:기한|마감|접수기간|신청기간)\s*[:：]?$', pre[-4:]) or
+            if not (re.search(r'(?:[~∼～]\s*[‘’\x27]?|(?:기한|마감|접수기간|신청기간)\s*[:：]?)$', pre[-8:]) or
                     re.match(r'\s*(?:마감|까지)', line[m.end():])):
                 continue
             if j + 1 < len(hits) and re.search('[~∼～]', line[m.end():hits[j+1].start()]):
                 continue
             end = day_value(m, base)
             if not end or not -2 <= (end-base).days <= 190:
+                continue
+            if re.match(r'\s*(?:오전|오후)',line[m.end():]):
                 continue
             result = {'end': str(end)}
             if m[4] and int(m[4]) <= 23 and int(m[5] or m[6] or 0) < 60:
@@ -113,6 +125,12 @@ def fields(title, description, base):
         out['type'] = '생활비'
     elif '등록금' in title:
         out['type'] = '등록금'
+    if re.search('온라인 신청|온라인 접수|홈페이지에서 신청|홈페이지를 통해 신청',description):
+        out['method']='온라인 신청 절차와 제출 서류는 원문에서 확인하세요.'
+    elif re.search('등기우편|등기 우편',description):
+        out['method']='등기우편 관련 안내가 있습니다. 소인과 도착 기준을 구분해 확인하세요.'
+    elif re.search('이메일.*제출|이메일.*접수|메일로 제출',description):
+        out['method']='이메일 제출 관련 안내가 있습니다. 담당 부서와 서식은 원문을 확인하세요.'
     if '국가장학' in title or '국가근로' in title:
         out['sector'] = '국가'
     elif re.search('재단|장학회|교외',title):
@@ -129,15 +147,19 @@ def detail_url(el, base):
     href = el.get('href','').strip()
     if not href or href.startswith(('#','javascript:')):
         code = el.get('onclick','')+' '+href
-        if 'janghak.khu.ac.kr' in base and (m:=re.search(r"['\(]\s*(\d{5,8})\b",code)):
+        if 'dongguk.edu' in base and (m:=re.search(r'(?<!\d)(2\d{7})(?!\d)',code)):
+            href = 'detail/'+m[1]
+        elif 'kosaf.go.kr' in base and (m:=re.search(r'(?<!\d)(2\d{4})(?!\d)',code)):
+            href = '?mode=view&seqNo='+m[1]
+        elif 'janghak.khu.ac.kr' in base and (m:=re.search(r"['\(]\s*(\d{5,8})\b",code)):
             href = 'view.do?boardId='+m[1]+'&menuNo=12300032'
         else:
             return
     u = urljoin(base,href)
-    if not safe(base,u) or not DETAIL.search(u) or re.search('down(load)?|attachNo=|fileidx=',u,re.I):
+    if len(u)>700 or not safe(base,u) or not DETAIL.search(u) or re.search('down(load)?|attachNo=|fileidx=',u,re.I):
         return
     p = urlsplit(u)
-    q = [(a,b) for a,b in parse_qsl(p.query) if a not in ('page','article.offset','articleLimit','currentPageNo','from','searchStr')]
+    q = [(a,b) for a,b in parse_qsl(p.query) if a not in ('page','article.offset','articleLimit','currentPageNo','from','searchStr','q','t','pageid','currPage')]
     return urlunsplit((p.scheme,p.netloc,p.path,urlencode(sorted(q)),''))
 
 
@@ -145,18 +167,20 @@ def parse_list(tree, base, today):
     found = {}
     for a in tree.xpath('//a[@href or @onclick]'):
         label = text_of(a)
-        if not TARGET.search(label) or not ENTRY.search(label) or IGNORE.search(label):
+        if re.search('모집마감|마감완료|^종료|[가-힣]장학생 명단',label) or not TARGET.search(label) or not ENTRY.search(label) or IGNORE.search(label):
             continue
         url = detail_url(a, base)
-        if not url:
+        if not url or re.search(r'@|01[016789][- ]?\d{3,4}[- ]?\d{4}',label):
             continue
         row = a.xpath('ancestor::tr[1]') or a.xpath('ancestor::li[1]')
         context = text_of(row[0]) if row else label
-        datestamps = [day_value(d,today) for d in FULL.finditer(context)]
+        datestamps = [day_value(d,today) for d in FULL.finditer(context.replace(label,' '))]
+        if not datestamps and (stamp:=re.search(r'\s(20\d\d[.-]\d\d[.-]\d\d)\.?\s*$',label)):
+            datestamps = [day_value(FULL.search(stamp[1]),today)]
         posted = next((t for t in reversed(datestamps) if t and t<=today),None)
         if posted and (today-posted).days>100:
             continue
-        label = re.sub(r'^(?:\s*(?:공지|\d{1,5}\s+|NEW|UPDATED)\s*)+', '',label)
+        label = re.sub(r'^(?:\s*(?:공지|진행|\d{1,4}\s+(?!년도|년|학년)|NEW|UPDATED)\s*)+', '',label)
         label = re.sub(r'(?:UPDATED|학생과|장학팀|학생지원팀|\s+20\d\d[.-]\d\d[.-]\d\d(?:\.|\s|$)).*$', '', label).strip()
         if 7 < len(label) < 190 and TARGET.search(label):
             found[url] = (label,posted)
@@ -210,9 +234,9 @@ class Client:
 
 def body(raw):
     tree = html.fromstring(raw)
-    for elem in tree.xpath('//script|//style|//header|//footer|//nav|//aside|//noscript|//form[@role="search"]'):
+    for elem in tree.xpath('//del|//s|//strike|//script|//style|//header|//footer|//nav|//aside|//noscript|//form[@role="search"]'):
         elem.drop_tree()
-    for selector in ('//*[contains(@class,"fr-view") or contains(@class,"artclView") or contains(@class,"b-con-box") or contains(@class,"view-con") or contains(@class,"board-view-content")]', '//article','//main'):
+    for selector in ('//*[contains(@class,"fr-view") or contains(@class,"artclView") or contains(@class,"b-con-box") or contains(@class,"view-con") or contains(@class,"board-view-content") or contains(@class,"view_cont") or contains(@class,"b-content-box") or contains(@class,"board-view-contents") or contains(@class,"kboard-content") or contains(@class,"view-content") or contains(@class,"b-con")]', '//article','//main'):
         items = tree.xpath(selector)
         if items:
             block = max(items,key=lambda it:len(text_of(it)))
@@ -227,6 +251,8 @@ def error_message(exc):
         return 'HTTP '+str(exc.code)
     if isinstance(exc,PermissionError):
         return '수집 범위 제한'
+    if type(exc) is ValueError and str(exc) in ('content type','oversize','redirect'):
+        return str(exc)
     return type(exc).__name__
 
 
@@ -243,10 +269,10 @@ def scan(item, old, now):
         for url,(title,posted) in list(found.items())[:35]:
             uid = sha256(url.encode()).hexdigest()[:16]
             prior = old.get(uid,{})
-            if prior and prior.get('title')==title and prior.get('detailAt') and now-datetime.fromisoformat(prior['detailAt']) < timedelta(hours=24):
+            if prior and prior.get('revision')==2 and prior.get('title')==title and prior.get('detailAt') and now-datetime.fromisoformat(prior['detailAt']) < timedelta(hours=24):
                 results.append(prior)
                 continue
-            row = dict(id=uid,title=title,source=name,url=url,first=prior.get('first',now.isoformat()),auto=True)
+            row = dict(revision=2,id=uid,title=title,source=name,url=url,first=prior.get('first',now.isoformat()),auto=True)
             if posted:
                 row['posted']=str(posted)
             desc = ''

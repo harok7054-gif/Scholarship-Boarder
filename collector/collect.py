@@ -475,7 +475,6 @@ def main(dest):
     active={k:v for k,v in active.items() if not v.get('registry')}
     # On rule migrations re-evaluate announcements from the previous pilot.
     legacy={s['source'] for s in previous.get('sources',[]) if s.get('home') and s.get('rule')!=providers.ARCHIVE}
-    active={k:v for k,v in active.items() if not (v.get('provider') and v.get('source') in legacy)}
     state['group']='공공데이터'
     states=[state]
     old=active.copy()
@@ -487,6 +486,8 @@ def main(dest):
             active.update({r['id']:r for r in rows})
     more,items=providers.collect(extra,old,previous.get('sources',[]),now,force='--refresh-providers' in sys.argv)
     states.extend(more)
+    migrated=legacy & {s['source'] for s in more if not s.get('error') and not s.get('partial')}
+    active={k:v for k,v in active.items() if not (v.get('provider') and v.get('source') in migrated)}
     active.update(items)
     active.update({r['id']:r for r in rows_registry})
     if not any(s['count'] and s['checked']==now.isoformat() for s in states if s['source']!=REGISTRY):

@@ -29,7 +29,7 @@ EXCLUDE=re.compile(r'초등학생|중학생|고등학생|고교생|고교장학�
 BAD_SITE=re.compile(r'도메인.{0,8}(?:판매|만료|파킹)|도박사이트|카지노사이트|실시간바카라|domain for sale|buy this domain|웹호스팅 서비스가 만료',re.I)
 STRIP=re.compile(r'[\s·•ㆍ_.,()\-·\[\]【】/]+')
 STAMP=re.compile(r'(?<!\d)(20\d\d|\d\d)[./년-]\s*(\d{1,2})[./월-]\s*(\d{1,2})(?!\d)')
-ARCHIVE='2026-12-v2'
+ARCHIVE='2026-12-v3'
 
 def load_providers(path=None):
     rows=[]
@@ -106,7 +106,7 @@ def parts(tree,root,base,today):
         discipline=re.sub(r'장학관|장학숙|장학재단|장학연구재단|장학문화재단|장학회|장학금기부','',token)
         if not PAGE.search(discipline) or not c.ENTRY.search(token) or c.IGNORE.search(token):
             continue
-        if re.search(r'공고마감|^\s*(?:마감|종료|완료)|선정발표|[차종]발표|대학원장학생|학자금대출|자선금|업그레이드|장학금지급|기숙사입사|수상자|오디션|장학생[가-힣]*네트워크|초중고생|감사글|임용|마감되었습니다|지급완료|최종발표|활동보고',token) or re.match(r'^\s*[\[【(]\s*(?:모집)?마감',label):
+        if re.search(r'선발현황|장학생선정공고|^대학원|구간산정신청|장학생선발안내포스터|무역챔프|공고마감|^\s*(?:마감|종료|완료)|선정발표|[차종]발표|대학원장학생|학자금대출|자선금|업그레이드|장학금지급|기숙사입사|수상자|오디션|장학생[가-힣]*네트워크|초중고생|감사글|임용|마감되었습니다|지급완료|최종발표|활동보고',token) or re.match(r'^\s*[\[【(]\s*(?:모집)?마감',label):
             continue
         if re.search(r'고등학생|고교생|중학생|초등학생|고교장학생|고등학교|초중고|중고등학생|중고생|대학원생',token) and not re.search('대학생|학부생|대학장학생|대학신입생',token):
             continue
@@ -159,7 +159,7 @@ def why(exc):
 def fetch(provider,old,now,prior,force=False):
     category,name,site=provider
     if (not force and prior.get('home')==site and prior.get('checked') and prior.get('rule')==ARCHIVE
-            and now-datetime.fromisoformat(prior['checked'])<timedelta(hours=5,minutes=45)):
+            and now-datetime.fromisoformat(prior['checked'])<timedelta(minutes=345 if prior.get('error') else 45)):
         return prior,[]
     state=dict(source=name,home=site,url=site,group=category,checked=now.isoformat(),count=0,rule=ARCHIVE)
     records=[]

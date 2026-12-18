@@ -35,7 +35,7 @@ export function compare(r,p){
   }
   if(p.score!==''&&p.score!=null){
     const target=r.gpa?.[p.scale]
-    if(!(r.freshExempt && p.grade==='1')) add(target==null||r.freshExempt&&!p.grade?undefined:Number(p.score)>=target,'평점')
+    if(!(r.freshExempt && p.grade==='1')) add(target==null||r.freshExempt&&!p.grade?undefined:Number(p.score)>=target?true:r.alternateScore?undefined:false,'평점')
     else add(true,'신입생 평점 예외')
   }
   const match=fail.length===0&&pass.length>0&&(!p.strict||unknown.length===0)
@@ -91,7 +91,7 @@ function autoRow(row){
     else if(/교내|이화복지|대학배정|동국가족|복지장학|교육보호장학/.test(row.title))r.sector='대학'
     else if(/재단|장학회/.test(r.source))r.sector='민간·재단'
   }
-  if(r.sector==='대학'||/전기전자|산업공학|농생대/.test(r.source))r.school=Object.values(schoolAliases).find(s=>r.source.startsWith(univ(s)))
+  if(r.sector==='대학'||/전기전자|산업공학|농생대/.test(r.source))r.school ||= Object.values(schoolAliases).find(s=>r.source.startsWith(univ(s)))
   if(/근로장학/.test(r.title))r.type='근로'
   if(/이공계|공학|기초과학|이공학/.test(r.title))r.stem=true
   r.type ||= '기타'

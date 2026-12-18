@@ -15,6 +15,7 @@ on:
       - 'tests/**'
       - 'docs/app.js'
       - 'docs/core.mjs'
+      - 'docs/providers.mjs'
       - 'docs/catalog.json'
       - '.github/workflows/collect.yml'
 
@@ -33,7 +34,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check search and eligibility
-        run: node --test tests/app.test.mjs
+        run: node --test tests/*.test.mjs
       - name: Check parser
         run: |
           python -m pip install -r collector/requirements.txt

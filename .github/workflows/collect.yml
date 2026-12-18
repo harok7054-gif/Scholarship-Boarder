@@ -8,6 +8,9 @@ on:
     paths:
       - 'collector/**'
       - 'tests/**'
+      - 'docs/app.js'
+      - 'docs/core.mjs'
+      - 'docs/catalog.json'
       - '.github/workflows/collect.yml'
 
 permissions:
@@ -24,6 +27,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Check search and eligibility
+        run: node --test tests/app.test.mjs
       - name: Check parser
         run: |
           python -m pip install -r collector/requirements.txt

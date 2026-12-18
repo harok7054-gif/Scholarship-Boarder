@@ -36,3 +36,12 @@ class OfficialData(unittest.TestCase):
         self.assertEqual(rows[0]['sector'],'민간·재단')
     def test_deadline_correction(self):
         self.assertEqual(dates('장학생 선발 ~12/18 17:00 변경 ~12/20 18:00', '',NOW)['time'],'18:00')
+    def test_csv_amount_and_official_url(self):
+        from collector.collect import parse_csv
+        from datetime import datetime
+        data='운영기관명,상품명,상품구분,모집시작일,모집종료일,홈페이지 주소,지원내역 상세내용\n'+\
+             '한국장학재단,이공계 장학,장학금,2026-12-01,20270102,https://www.kosaf.go.kr/ko/scholar.dopg=x,○ 120만원※ 참고\n'
+        r=parse_csv(data,datetime(2026,12,18))[0]
+        self.assertEqual(r['url'],'https://www.kosaf.go.kr/ko/scholar.do?pg=x')
+        self.assertEqual(r['sector'],'국가')
+        self.assertEqual(r['amount'],120)

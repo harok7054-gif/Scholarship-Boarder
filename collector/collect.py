@@ -330,7 +330,7 @@ def parse_csv(raw,now):
                     pass
         title,org=get('상품명'),get('운영기관명')
         end,start=stamp('모집종료일'),stamp('모집시작일')
-        if not title or not org or '장학' not in get('상품구분') or not end or not start or end<start:
+        if not title or not org or '교통사고 생계지원금' in title or '장학' not in get('상품구분') or not end or not start or end<start:
             continue
         if (now.date()-end).days>=100 or start>now.date()+timedelta(days=366):
             continue
@@ -348,6 +348,11 @@ def parse_csv(raw,now):
         kind=get('운영기관구분')
         sector=('지자체' if '지방' in kind or '지자체' in kind else '민간·재단' if '민간' in kind or '재단' in kind else
                 '대학' if '대학' in kind else '국가' if '정부' in kind or '공공' in kind else '교외')
+        if '한국장학재단' in org:
+            homepage=homepage.replace('.dopg=', '.do?pg=')
+            sector='국가'
+        if sector=='교외' and re.search('장학회|재단',org):
+            sector='민간·재단'
         money=get('지원내역 상세내용',190)
         conditions=[get(c) for c in ['성적기준 상세내용','소득기준 상세내용','특정자격 상세내용','지역거주여부 상세내용','자격제한 상세내용']]
         condition=' · '.join(x for x in conditions if x)
@@ -358,10 +363,18 @@ def parse_csv(raw,now):
             details['type']='등록금'
         if '생활비' in money and '등록금' not in money:
             details['type']='생활비'
-        if not details.get('money') and len(money)<=24 and money:
-            details['money']=money
-        if not details.get('money') and (m:=re.fullmatch(r'\s*(학기당|월|연|최대|1인당)?\s*([\d,]+)\s*만\s*원\s*',money)):
-            details['amount']=int(m[2].replace(',',''))
+        simple=money.split('※')[0].lstrip('○●・ -').strip()
+        if simple.count('원')>1 and len(re.findall(r'\d+\s*(?:만|백만)?\s*원',simple))>1:
+            details.pop('money',None)
+            details.pop('amount',None)
+        elif (m:=re.fullmatch(r'(학기당|월|연|최대|1인당)?\s*([\d,]+(?:\.\d+)?)\s*(만)?\s*원',simple)):
+            value=float(m[2].replace(',','')) / (1 if m[3] else 10000)
+            if 0<value<=10000:
+                details.update(money=(m[1] or '')+f'{value:g}만 원',amount=value)
+        elif (m:=re.search(r'활동시급\s*([\d,]+)\s*원$',simple)):
+            details.update(money='시급 '+format(int(m[1].replace(',','')),',')+'원',type='근로')
+        elif not details.get('money') and len(simple)<=16 and simple:
+            details['money']=simple
         if '이공계' in get('학과구분') and '인문' not in get('학과구분'):
             details['stem']=True
         obj=dict(id=uid,auto=True,registry=True,source=REGISTRY,title=title,org=org,url=homepage,
@@ -377,9 +390,11 @@ def parse_csv(raw,now):
 def registry(old,now,previous):
     saved=[v for v in old.values() if v.get('registry')]
     old_info=next((s for s in previous.get('sources',[]) if s['source']==REGISTRY),{})
+    if old_info.get('format')!=2:
+        old_info={}
     if old_info.get('checked','')[:10]==str(now.date()) and not old_info.get('error') and saved:
         return dict(old_info,count=len(saved)),saved
-    info={'source':REGISTRY,'url':REGISTRY_INFO,'count':0,'checked':now.isoformat()}
+    info={'format':2,'source':REGISTRY,'url':REGISTRY_INFO,'count':0,'checked':now.isoformat()}
     try:
         client=Client(REGISTRY_INFO)
         meta=json.loads(client.read(METADATA,public_data=True))

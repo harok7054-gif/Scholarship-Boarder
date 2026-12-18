@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#12213a">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="대학생을 위한 전국 장학금 공고 모음. 재단과 대학 공고의 신청 기간, 장학 금액, 학점과 소득 기준을 비교하고 마감일을 저장하세요.">
+<title>Scholarship Boarder | 장학금 공고</title>
+<link rel="icon" href="./brand.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<a href="#results" class="skip">검색 결과로 이동</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="./"><img alt="" src="./brand.svg" width="39" height="38">Scholarship Boarder</a>
+<nav aria-label="메인 메뉴">
+<button data-nav="list" class="current">장학금 공고</button>
+<button data-nav="calendar"><i data-i="calendar"></i>마감 캘린더</button>
+<button data-nav="saved"><i data-i="bookmark"></i>저장한 공고 <span id="savedN">0</span></button>
+</nav>
+<button id="profileBtn" class="account"><i data-i="user"></i>내 조건 설정</button>
+</div></header>
+<main class="wrap">
+<section class="heading">
+<div><h1 id="title">장학금 공고</h1>
+<div class="sync"><button id="syncinfo"><b></b><span id="stamp">공고 불러오는 중</span></button><button id="refresh" title="새 공고 확인" aria-label="새 공고 확인"><i data-i="refresh"></i></button></div></div>
+<img src="./art.svg" class="art" alt="" width="373" height="132">
+</section>
+<section class="panel filters" aria-label="공고 검색">
+<form id="search">
+<div class="searchLine">
+<div class="searchBox">
+<label class="select scope"><select id="scope" aria-label="검색 범위"><option value="all">통합검색</option><option value="title">장학금명</option><option value="org">기관명</option><option value="condition">지원 조건</option></select></label>
+<input id="query" type="search" autocomplete="off" placeholder="장학금명, 기관명, 키워드를 검색하세요" aria-label="검색어">
+</div>
+<button type="submit" aria-label="검색" class="btn yellow searchBtn"><i data-i="search"></i>검색</button>
+<button type="button" id="detailsBtn" title="상세 필터" aria-label="상세 필터" class="btn outline" aria-expanded="false" aria-controls="extra"><i data-i="filter"></i><span>상세 필터</span><span id="detailN"></span><i data-i="down"></i></button>
+</div>
+<div class="extras" id="extra" hidden>
+<label>장학 유형<span class="select"><select name="type"><option value="">전체 유형</option><option>생활비</option><option>등록금</option><option>근로</option><option>복합지원</option><option>선택지원</option><option>기타</option></select></span></label>
+<label>운영 기관<span class="select"><select name="sector"><option value="">모든 기관</option><option>민간·재단</option><option>국가</option><option>대학</option><option>지자체</option></select></span></label>
+<label>학교·지역 키워드<input type="search" name="area" placeholder="예시  경희대, 경남"></label>
+<label>최소 공시 금액 (만 원)<input type="number" name="amount" min="0" step="any" placeholder="단위별 표기액 기준"></label>
+<label>마감일 시작<input name="from" type="date"></label>
+<label>마감일 종료<input name="to" type="date"></label>
+<label>하나 이상 포함 (OR)<input type="search" name="any" placeholder="생활비 봉사 연구"></label>
+<label>제외할 단어 (NOT)<input type="search" name="exclude" placeholder="대학원 교환학생"></label>
+<div class="fast"><b>빠른 마감일 선택</b><button type="button" data-fast="0">오늘</button><button type="button" data-fast="7">1주일</button><button type="button" data-fast="14">2주일</button><button type="button" data-fast="30">30일</button><button type="button" data-fast="-1">기간 해제</button></div>
+<small>기본 검색은 띄어 쓴 단어를 모두 포함합니다. 금액은 공고에 표시된 월·학기·연간 금액 중 대표 금액으로 비교하며 금액 미상은 제외합니다.</small>
+</div>
+</form>
+<div class="quick">
+<div id="statuses" role="group" aria-label="접수 상태"></div>
+<div class="quickRight">
+<label><input type="checkbox" id="stem">이공계 특화</label><label><input type="checkbox" id="outside">교외 장학금</label>
+<button id="reset"><i data-i="reset"></i>초기화</button></div>
+</div>
+</section>
+<div id="notice" hidden></div>
+<section id="results" aria-label="장학금 목록">
+<div class="toolbar">
+<div class="toolsLeft">
+<h2 id="total" aria-live="polite">총 <b>0</b>건</h2>
+<span class="split"></span>
+<label class="toggle"><input type="checkbox" role="switch" id="matching"><span></span>내 조건에 맞는 공고</label>
+</div>
+<div class="toolsRight" id="tools">
+<label class="select sorter"><select id="sort" aria-label="정렬"><option value="deadline">마감 임박순</option><option value="recent">최신 등록순</option><option value="amount">높은 금액순</option><option value="title">이름순</option></select></label>
+<div class="modes"><button data-mode="list" aria-label="목록 보기" title="목록 보기" aria-pressed="true"><i data-i="list"></i></button><button data-mode="grid" aria-label="카드 보기" title="카드 보기" aria-pressed="false"><i data-i="grid"></i></button></div>
+</div>
+</div>
+<div id="matches" hidden></div>
+<div id="content"><div class="panel loading">공고를 불러오고 있습니다.</div></div><div id="pager"></div>
+</section>
+<footer><div>접수 일정은 한국 표준시 기준입니다. 학교별 추천 기한과 지원 자격은 반드시 원문에서 확인하세요.</div>
+<div><button id="sources"><i data-i="database"></i>수집 현황</button><span></span><a href="https://github.com/harok7054-gif/Scholarship-Boarder" rel="noopener noreferrer" target="_blank">GitHub</a></div></footer>
+</main>
+<dialog id="profile" aria-labelledby="profileTitle">
+<form id="myForm">
+<div class="modalTitle"><h2 id="profileTitle">내 조건 설정</h2><button type="button" data-close aria-label="닫기"><i data-i="x"></i></button></div>
+<p class="light">입력한 항목만 비교합니다. 학점과 소득 정보는 이 브라우저에만 저장됩니다.</p>
+<div class="formCols">
+<label>소속 대학<input type="text" name="school" maxlength="40" placeholder="예시  경희대학교"></label>
+<label>전공 계열<span class="select"><select name="major"><option value="">선택 안 함</option><option>공학</option><option>자연과학</option><option>인문·사회</option><option>예체능</option><option>의약·보건</option><option>기타</option></select></span></label>
+<label>모집 학기 학년<span class="select"><select name="grade"><option value="">선택 안 함</option><option value="1">1학년 · 입학 예정</option><option value="2">2학년</option><option value="3">3학년</option><option value="4">4학년</option><option value="5">5학년</option><option value="6">6학년</option></select></span></label>
+<label>학자금 지원구간<span class="select"><select name="income" id="income"><option value="">선택 안 함</option><optgroup label="2027년 1학기부터"><option>가</option><option>나</option><option>다</option><option>라</option><option>마</option></optgroup><optgroup id="old" label="기존 구간"></optgroup></select></span></label>
+<label>비교할 평점<input type="number" name="score" id="score" min="0" max="4.5" step="0.01" placeholder="예시  3.75"></label>
+<label>학점 만점<span class="select"><select name="scale" id="scale"><option>4.5</option><option>4.3</option><option>4.0</option></select></span></label>
+</div>
+<div class="info"><i data-i="info"></i><div>공고에 명시된 만점 기준으로만 평점을 비교합니다. 직전 학기와 누적 평점의 차이, 세부 전공, 중복 수혜 제한은 직접 확인하세요. <a href="https://www.kosaf.go.kr/ko/notice.do?mode=view&seqNo=21521" rel="noopener noreferrer" target="_blank">지원구간 개편 안내</a></div></div>
+<label class="check"><input type="checkbox" name="strict">입력한 모든 조건을 비교할 수 있는 공고만 보기</label>
+<div class="modalBottom"><button type="button" class="clear" id="erase"><i data-i="reset"></i>내 조건 삭제</button><button type="submit" class="btn yellow">저장하고 적용</button></div>
+</form>
+</dialog>
+<dialog id="detail" aria-labelledby="detailTitle"></dialog>
+<dialog id="sourcesDlg" aria-labelledby="sourceTitle"></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>공고를 검색하려면 자바스크립트를 켜세요.</noscript>
+</body>
+</html>

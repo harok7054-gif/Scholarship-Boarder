@@ -1,0 +1,59 @@
+<svg viewBox="0 0 408 144" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="blue" x1=".1" y1="0" x2="1" y2="1"><stop stop-color="#4276ce"/><stop offset="1" stop-color="#8bc5ff"/></linearGradient>
+ <linearGradient id="gold" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#ffe78b"/><stop offset="1" stop-color="#ffbd25"/></linearGradient>
+ <linearGradient id="cap" x1=".2" x2=".85" y1=".9" y2="0"><stop stop-color="#101e3a"/><stop offset="1" stop-color="#334e7d"/></linearGradient>
+ <linearGradient id="page" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#c9d6eb"/><stop offset=".42" stop-color="#fdfdff"/><stop offset="1" stop-color="#e0eaf9"/></linearGradient>
+ <g id="coin" stroke="#b57400" stroke-width="1.35" stroke-linejoin="round">
+  <path d="M-16-1v4a16 6 0 0 0 32 0v-4" fill="#f2a512"/>
+  <path d="M-10 4v3M-6 4v4M5 4v4M10 3v4" stroke="#cd8112"/>
+  <ellipse cy="-1" rx="16" ry="6" fill="#ffda52"/>
+  <ellipse cy="-1" rx="11.5" ry="3.6" fill="#ffc12c" stroke="#ec9c1b"/>
+ </g>
+</defs>
+<ellipse cx="255" cy="126" rx="128" ry="7" fill="#dce5f2"/>
+<path d="M108 94C93 113 52 116 51 98c-1-19 54-19 53 2-1 23-73 9-94-14M303 78c76-4 84-65 47-62-20 2-16 23 4 26 18 3 32-4 45-14" stroke="#91aad3" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 6"/>
+<g stroke="#273e67" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="m65 56 66-22-24 40-12-12-6 9-1-12Z" fill="#f8fbff"/>
+<path d="m88 59 43-25-36 28-6 9Z" fill="#90b6ef"/>
+<path d="m95 62 36-28-24 40Z" fill="#d6e6fc"/>
+<path d="m168 102 81-24 84 23-1 16-75 19-90-18c-9-1-8-15 1-16Z" fill="#4272c0"/>
+<path d="m168 101 74-22 91 22-77 19Z" fill="#6b9ff2"/>
+<path d="m259 122 71-18q-3 6 0 11l-71 18q-3-5 0-11Z" fill="url(#page)" stroke="none"/>
+<path d="m177 109 53 11" stroke="#8abfff" stroke-width="2.8"/>
+<path d="m316 81-87-17-69 21 1 14 82 18 73-19c7-2 9-15 0-17Z" fill="#f0a611"/>
+<path d="m160 85 69-22 87 18-73 22Z" fill="url(#gold)"/>
+<path d="m164 88 76 17q2 4 0 9l-76-16q2-6 0-10Z" stroke="none" fill="url(#page)"/>
+<path d="m165 94 74 16" stroke="#bac9df" stroke-width="1"/>
+<path d="m259 105 40-10M306 87v10m5-11v10" stroke="#ffe47a" stroke-width="2.3"/>
+<path d="m189 68 62-17 72 15 1 14-67 19-69-15q-10-9 1-16Z" fill="#679cf1"/>
+<path d="m188 68 65-18 70 16-67 18Z" fill="#bcd9fe"/>
+<path d="m191 70 65 14-1 15-66-15q-8-7 2-14Z" fill="url(#blue)"/>
+<path d="m258 87 62-18q-3 6 0 10l-62 17q-3-5 0-9Z" fill="url(#page)" stroke="none"/>
+<path d="m278 80 12-3v19l-6-4-6 7Z" fill="#ff715e" stroke-width="1.25"/>
+<path d="m196 77 46 10" stroke="#bcdcff" stroke-width="2.2"/>
+<g transform="translate(-8,-1) rotate(-7,238,44)">
+<path d="m197 36 6 30q32 19 83 0l3-32Z" fill="url(#cap)" stroke="#0e203d"/>
+<path d="M203 65q31-16 83 0c-12 16-66 17-83 0Z" fill="#0e1d38" stroke="#0e203d"/>
+<path d="m170 29 72-23 75 27v4l-76 23-71-27Z" fill="#162942" stroke="#0e203d"/>
+<path d="m170 29 74-22 73 26-76 22Z" fill="url(#cap)" stroke="#0e203d"/>
+<path d="m177 29 64 23 69-19" stroke="#566e97" stroke-width="1.3"/>
+<path d="m242 30-48 8q-9 1-9 8l-2 24" stroke="#17253b" stroke-width="5"/>
+<path d="m242 30-48 8q-9 1-9 8l-2 24" stroke="#ffca3d" stroke-width="2.8"/>
+<ellipse cx="242" cy="29" rx="6" ry="3.2" fill="#ffce44" stroke="#102240"/>
+<path d="M183 68q-7 6-8 18l12 2q1-11-4-20Z" fill="#ffbd29" stroke="#a76a09" stroke-width="1.35"/>
+<path d="m182 74-3 10" stroke="#ffe48a"/>
+<circle cx="183" cy="67" r="4" stroke="#aa7104" stroke-width="1.4" fill="#ffd652"/>
+</g>
+</g>
+<g transform="translate(148 119)"><use href="#coin"/><use y="-6" href="#coin"/><use y="-12" href="#coin"/></g>
+<g transform="translate(340 119)"><use href="#coin"/><use y="-6" href="#coin"/><use y="-12" href="#coin"/><use y="-18" href="#coin"/><use y="-24" href="#coin"/></g>
+<g transform="translate(363 123)"><use href="#coin"/><use y="-6" href="#coin"/></g>
+<g transform="translate(332 63) rotate(19)" stroke-linejoin="round">
+<ellipse cx="1.7" cy="1" rx="13" ry="15.5" fill="#e4a019" stroke="#b47100" stroke-width="1.4"/>
+<ellipse cx="-1" rx="13" ry="15.5" fill="#ffe188" stroke="#b47100" stroke-width="1.4"/>
+<ellipse cx="-1" rx="10" ry="12.5" fill="url(#gold)" stroke="#f1aa1a"/>
+<path d="m-8-5 3 10 4-9 3 9 3-10M-9 0H6" stroke="#b77808" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<circle cx="143" cy="64" r="3" fill="#71a3ed"/><circle cx="300" cy="11" r="3" fill="#f6ba29"/><circle cx="384" cy="77" r="4" fill="#bed7fb"/><circle cx="106" cy="21" r="2.8" fill="#ffca42"/>
+</svg>

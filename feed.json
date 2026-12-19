@@ -1,13 +1,13 @@
 {
  "version": 1,
- "checked": "2026-12-19T23:06:37+09:00",
+ "checked": "2026-12-20T03:22:59+09:00",
  "sources": [
   {
    "format": 3,
    "source": "한국장학재단 공공데이터",
    "url": "https://www.data.go.kr/data/15028252/fileData.do",
-   "count": 392,
-   "checked": "2026-12-19T07:45:03+09:00",
+   "count": 366,
+   "checked": "2026-12-20T03:22:59+09:00",
    "file": "FILE_000000007768580",
    "group": "공공데이터"
   },
@@ -15,21 +15,21 @@
    "source": "MBK장학재단",
    "url": "https://www.mbkscholars.org/kor/support/selection_list.html",
    "count": 1,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "민간·재단"
   },
   {
    "source": "우양재단",
    "url": "https://www.wooyang.org/News/",
    "count": 1,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "민간·재단"
   },
   {
    "source": "국립순천대",
    "url": "https://www.scnu.ac.kr/SCNU/na/ntt/selectNttList.do?bbsId=4489&mi=8692",
    "count": 7,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
@@ -37,7 +37,7 @@
    "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do",
    "count": 0,
    "error": "URLError",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
@@ -45,29 +45,28 @@
    "url": "https://life.u1.ac.kr/u1/community/scholarship.do",
    "count": 0,
    "error": "URLError",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "연세대 전기전자",
    "url": "https://yfl.yonsei.ac.kr/ee/community/academic_notice.do",
    "count": 4,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "서울대 학부대학",
    "url": "https://snuc.snu.ac.kr/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD/",
    "count": 11,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "서울대 공대 산업공학",
    "url": "https://ie.snu.ac.kr/notice/",
    "count": 9,
-   "partial": "URLError",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
@@ -75,63 +74,63 @@
    "url": "https://www.kosaf.go.kr/ko/notice.do?ctgrId1=0000000002",
    "count": 0,
    "error": "대상 링크 미확인",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "공공기관"
   },
   {
    "source": "이화여대",
    "url": "https://www.ewha.ac.kr/ewha/bachelor/scholarship-notice.do",
    "count": 14,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "서울대 농생대",
    "url": "https://cals.snu.ac.kr/board/scholarship",
    "count": 9,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "연세대 미래",
    "url": "https://ycms.yonsei.ac.kr/wsw/notice/scholarship-board.do",
    "count": 13,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "경희대",
    "url": "https://janghak.khu.ac.kr/janghak/user/bbs/BMSR00040/list.do?menuNo=12300032",
    "count": 9,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "동아대",
    "url": "https://www.donga.ac.kr/academics/scholarship/notices",
    "count": 10,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "전주대",
    "url": "https://engin.jj.ac.kr/jj/community/notice03.do",
    "count": 21,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "국민대",
    "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/index.do",
    "count": 14,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
    "source": "동국대",
    "url": "https://www.dongguk.edu/article/JANGHAKNOTICE/list",
    "count": 16,
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "group": "대학"
   },
   {
@@ -139,7 +138,7 @@
    "home": "https://www.dbfoundation.or.kr/",
    "url": "https://www.dbfoundation.or.kr/news/notice/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -149,7 +148,7 @@
    "home": "https://dncf.or.kr/",
    "url": "https://dncf.or.kr/notice/notice/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -159,7 +158,7 @@
    "home": "https://www.ibkfoundation.or.kr/",
    "url": "https://www.ibkfoundation.or.kr/boarddata/catalog?board_seq=1&mn=15",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -169,7 +168,7 @@
    "home": "https://www.kcffd.org/",
    "url": "https://www.kcffd.org/bbs/board.php?bo_table=notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -179,7 +178,7 @@
    "home": "https://scholarship.ktngtogether.com/",
    "url": "https://scholarship.ktngtogether.com/bbsctt/list.do?key=2309040011",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -189,7 +188,7 @@
    "home": "https://www.ybz.or.kr/",
    "url": "https://www.ybz.or.kr/board/common_notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -209,7 +208,7 @@
    "home": "https://www.goyeon.or.kr/",
    "url": "https://www.goyeon.or.kr/bbs/board.php?bo_table=notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -219,7 +218,7 @@
    "home": "https://www.ikef.or.kr/",
    "url": "https://www.ikef.or.kr/bbs/board.php?bo_table=m31",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "partial": "HTTP 500",
@@ -230,7 +229,7 @@
    "home": "https://mhcusf.or.kr/",
    "url": "https://mhcusf.or.kr/bbs/board.php?bo_table=notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -250,7 +249,7 @@
    "home": "https://gurosc.or.kr/",
    "url": "https://gurosc.or.kr/notice/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -260,7 +259,7 @@
    "home": "https://gknf.or.kr/",
    "url": "https://gknf.or.kr/sub_business/scholarship_sc01_01.php",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -270,7 +269,7 @@
    "home": "https://goodfamily.or.kr/",
    "url": "https://goodfamily.or.kr/bbs/board.php?bo_table=notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -280,7 +279,7 @@
    "home": "https://kfoc.or.kr/",
    "url": "https://kfoc.or.kr/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -290,7 +289,7 @@
    "home": "https://www.keumsin.or.kr/",
    "url": "https://www.keumsin.or.kr/contact",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -300,7 +299,7 @@
    "home": "https://mjsf.co.kr/",
    "url": "https://mjsf.co.kr/default/board/01.php",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -310,7 +309,7 @@
    "home": "https://www.jkhuhfoundation.or.kr/",
    "url": "https://www.jkhuhfoundation.or.kr/board/list?bd_id=bbs01",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -320,7 +319,7 @@
    "home": "https://www.daesangfoundation.or.kr/",
    "url": "https://www.daesangfoundation.or.kr/news/data",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -330,7 +329,7 @@
    "home": "https://www.daewoongfoundation.or.kr/",
    "url": "https://www.daewoongfoundation.or.kr/apply",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -340,7 +339,7 @@
    "home": "https://www.kea.kr/",
    "url": "https://www.kea.kr/sub_archives/eval_board.php",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -350,7 +349,7 @@
    "home": "https://www.dongam.biz/",
    "url": "https://www.dongam.biz/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -360,7 +359,7 @@
    "home": "https://djfoundation.or.kr/",
    "url": "https://djfoundation.or.kr/board/notice/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -370,7 +369,7 @@
    "home": "https://www.yonkang.org/",
    "url": "https://www.yonkang.org/en",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -378,19 +377,19 @@
   {
    "source": "두을장학재단",
    "home": "https://www.dooeul.or.kr/",
-   "url": "https://www.dooeul.or.kr/home/main/board/bbsNormalList.do?encMenuId=456e4a7650636263787265524c786556464e424c4e773d3d",
+   "url": "https://www.dooeul.or.kr/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
-   "scope": "board"
+   "error": "응답 지연"
   },
   {
    "source": "롯데장학재단",
    "home": "https://lottefoundation.or.kr/notice?tab=notice",
    "url": "https://lottefoundation.or.kr/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -400,7 +399,7 @@
    "home": "https://medihealsf.or.kr/",
    "url": "https://medihealsf.or.kr/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -410,7 +409,7 @@
    "home": "https://myungfoundation.or.kr/",
    "url": "https://myungfoundation.or.kr/main/ko/index.html",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -420,7 +419,7 @@
    "home": "https://www.mogamfoundation.or.kr/",
    "url": "https://www.mogamfoundation.or.kr/board/board_basic_news_type01/board_list.asp?scrID=0000000214&pageNum=3&subNum=1&ssubNum=1",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -430,7 +429,7 @@
    "home": "https://www.miraenanum.org/",
    "url": "https://www.miraenanum.org/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -440,7 +439,7 @@
    "home": "https://bahromsf.or.kr/",
    "url": "https://bahromsf.or.kr/News?category=cL8B2h007O",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -450,7 +449,7 @@
    "home": "https://parkseoboscholarship.org/",
    "url": "https://parkseoboscholarship.org/26",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -460,7 +459,7 @@
    "home": "https://beomeun.or.kr/",
    "url": "https://beomeun.or.kr/23",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -470,7 +469,7 @@
    "home": "https://www.sdream.or.kr/portal/apply/global",
    "url": "https://www.sdream.or.kr/portal/information/news?bbsDivCd=BBSDC01",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -480,7 +479,7 @@
    "home": "https://sangahfoundation.or.kr/",
    "url": "https://sangahfoundation.or.kr/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -490,7 +489,7 @@
    "home": "https://www.sontaehee.co.kr/",
    "url": "https://www.sontaehee.co.kr/30",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -500,7 +499,7 @@
    "home": "https://www.songamfoundation.org/",
    "url": "https://www.songamfoundation.org/?module=Board&action=SiteBoard&sMode=SELECT_FORM&iBrdNo=1",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -510,7 +509,7 @@
    "home": "https://www.fecwf.or.kr/",
    "url": "https://www.fecwf.or.kr/community/notice.html",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -520,7 +519,7 @@
    "home": "https://www.sillafoundation.com/",
    "url": "https://www.sillafoundation.com/category/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -530,7 +529,7 @@
    "home": "https://www.sinyang.org/",
    "url": "https://www.sinyang.org/default/customer/cust06.php?sub=06",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -540,7 +539,7 @@
    "home": "https://www.shsf.or.kr/",
    "url": "https://www.shsf.or.kr/business/list",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -550,7 +549,7 @@
    "home": "https://www.asiadf.org/",
    "url": "https://www.asiadf.org/board/board_bagic/board_list.asp?scrID=0000000112&pageNum=3&subNum=1&ssubNum=1",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -560,7 +559,7 @@
    "home": "https://www.fyf.or.kr/",
    "url": "https://www.fyf.or.kr/fd_news/news.php?mode=search&page=1&type_code=NT0002",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -570,7 +569,7 @@
    "home": "https://egifoundation.or.kr/",
    "url": "https://egifoundation.or.kr/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -580,7 +579,7 @@
    "home": "https://www.pensaf.or.kr/",
    "url": "https://www.pensaf.or.kr/com/com-1.html",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -590,7 +589,7 @@
    "home": "https://www.okposnc.or.kr/",
    "url": "https://www.okposnc.or.kr/contents.asp?page=498",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -600,7 +599,7 @@
    "home": "https://www.woonkyung.or.kr/",
    "url": "https://www.woonkyung.or.kr/blog/categories/whatsnew",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 2,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -610,7 +609,7 @@
    "home": "https://www.yuha.or.kr/",
    "url": "https://www.yuha.or.kr/news_Notice.aspx",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -620,7 +619,7 @@
    "home": "https://www.innisfreemoeum.or.kr/",
    "url": "https://www.innisfreemoeum.or.kr/notice/notice-view.do?seq=74",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -630,7 +629,7 @@
    "home": "https://idream.imweb.me/",
    "url": "https://idream.imweb.me/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -640,7 +639,7 @@
    "home": "https://inhaasf.com/",
    "url": "https://inhaasf.com/asf/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "partial": "HTTP 404",
@@ -651,7 +650,7 @@
    "home": "https://www.iljufoundation.org/",
    "url": "https://www.iljufoundation.org/html/NewsNoticeFront01.do",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -661,7 +660,7 @@
    "home": "https://chunginwookfoundation.org/",
    "url": "https://chunginwookfoundation.org/bbs/board.php?bo_table=m03_01",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -671,7 +670,7 @@
    "home": "https://jejusc.co.kr/",
    "url": "https://jejusc.co.kr/sub/sub05_01.php",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -681,7 +680,7 @@
    "home": "https://www.jiguchon.or.kr/",
    "url": "https://www.jiguchon.or.kr/bbs/board.php?bo_table=G01",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -691,7 +690,7 @@
    "home": "https://paan.or.kr/",
    "url": "https://paan.or.kr/sub/sub02_01.php",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -701,7 +700,7 @@
    "home": "https://pjdjkjscholarship.or.kr/",
    "url": "https://pjdjkjscholarship.or.kr/16",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -711,7 +710,7 @@
    "home": "https://www.mokhoon.or.kr/",
    "url": "https://www.mokhoon.or.kr/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -721,7 +720,7 @@
    "home": "https://www.postf.org/",
    "url": "https://www.postf.org/news/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -731,7 +730,7 @@
    "home": "https://www.koreatoraysf.org/",
    "url": "https://www.koreatoraysf.org/ko/prcenter/noticeList.do",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -741,7 +740,7 @@
    "home": "https://foundation.ksfc.co.kr/",
    "url": "https://foundation.ksfc.co.kr/board/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 2,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -751,7 +750,7 @@
    "home": "https://hsf.kr/",
    "url": "https://hsf.kr/Notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -761,7 +760,7 @@
    "home": "https://www.cmkfoundation-scholarship.org/Notice",
    "url": "https://www.cmkfoundation-scholarship.org/Notice/Detail?listID=394&pageidx=1",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -771,7 +770,7 @@
    "home": "https://www.hyunsong.kr/",
    "url": "https://www.hyunsong.kr/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -781,7 +780,7 @@
    "home": "https://hscf.co.kr/waybbs/way_bbs.php?bo_table=notice_withhs",
    "url": "https://hscf.co.kr/waybbs/way_bbs.php?bo_table=notice_withhs",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -791,7 +790,7 @@
    "home": "https://www.sanhakfund.or.kr/",
    "url": "https://www.sanhakfund.or.kr/client/board/notice_view.asp?sidx=180&cate=C&cpage=1",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -801,7 +800,7 @@
    "home": "https://www.gninjae.or.kr/",
    "url": "https://www.gninjae.or.kr/bbs/board.php?bo_table=b3",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -811,7 +810,7 @@
    "home": "https://www.gcdream.kr/",
    "url": "https://www.gcdream.kr/bbs/board.php?bo_table=scholaship",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -819,19 +818,19 @@
   {
    "source": "군포사랑장학회",
    "home": "https://www.gunpolove.or.kr/",
-   "url": "https://www.gunpolove.or.kr/brd/board/237/L/menu/216.do?brdType=R&thisPage=1&bbIdx=12063",
+   "url": "https://www.gunpolove.or.kr/",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
-   "scope": "board"
+   "error": "인증서 확인 실패"
   },
   {
    "source": "김제사랑장학재단",
    "home": "https://www.gimjelove.kr/",
    "url": "https://www.gimjelove.kr/",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -841,7 +840,7 @@
    "home": "https://www.dalseoij.org/",
    "url": "https://www.dalseoij.org/dalseoij/page.do?mnu_code=MAIN0401&bod_sn=2365&pageNo=1&cmd=2",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -851,7 +850,7 @@
    "home": "https://www.dhcitizen.or.kr/",
    "url": "https://www.dhcitizen.or.kr/www/selectBbsNttList.do?bbsNo=12&key=113",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -861,7 +860,7 @@
    "home": "https://www.suwon4u.or.kr/",
    "url": "https://www.suwon4u.or.kr/?p=14",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -871,7 +870,7 @@
    "home": "https://www.scij.kr/",
    "url": "https://www.scij.kr/",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -881,7 +880,7 @@
    "home": "https://www.shinjae.or.kr/",
    "url": "https://www.shinjae.or.kr/n41",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -891,7 +890,7 @@
    "home": "https://www.ypedc.or.kr/",
    "url": "https://www.ypedc.or.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -901,7 +900,7 @@
    "home": "https://www.ygef.or.kr/",
    "url": "https://www.ygef.or.kr/",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -911,7 +910,7 @@
    "home": "https://www.ydpsf.or.kr/",
    "url": "https://www.ydpsf.or.kr/html/?pmode=BBBS0036300002",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -921,7 +920,7 @@
    "home": "https://www.wanjuinjae.or.kr/",
    "url": "https://www.wanjuinjae.or.kr/bbs/board.php?bo_table=notice",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -931,7 +930,7 @@
    "home": "https://www.yijanghak.or.kr/",
    "url": "https://www.yijanghak.or.kr/notice",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -941,7 +940,7 @@
    "home": "https://uscdream.kr/",
    "url": "https://uscdream.kr/open_content/community/notice/",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -951,7 +950,7 @@
    "home": "https://www.2000scholar.or.kr/",
    "url": "https://www.2000scholar.or.kr/board/board.php?sp=notice",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -961,7 +960,7 @@
    "home": "https://www.hstree.org/",
    "url": "https://www.hstree.org/news/notice.do",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -971,7 +970,7 @@
    "home": "https://www.jntle.kr/main/board/2/1",
    "url": "https://www.jntle.kr/main/board/2",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -981,7 +980,7 @@
    "home": "https://www.jinjae.kr/",
    "url": "https://www.jinjae.kr/main/menu?gc=605XOAS&do=view&bwrite_id=204",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -991,7 +990,7 @@
    "home": "https://www.jcsf.or.kr/",
    "url": "https://www.jcsf.or.kr/sub0401/95",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1001,7 +1000,7 @@
    "home": "https://jiles.or.kr/",
    "url": "https://jiles.or.kr/community/notice/othernews.htm?act=view&seq=13246",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1011,7 +1010,7 @@
    "home": "https://www.jcbrain.kr/",
    "url": "https://www.jcbrain.kr/bbs/board.php?bo_table=s5_1",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1021,7 +1020,7 @@
    "home": "https://www.hedu.or.kr/",
    "url": "https://www.hedu.or.kr/infoCenter/notice/list.asp",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1031,7 +1030,7 @@
    "home": "https://www.hamansf.or.kr/",
    "url": "https://www.hamansf.or.kr/bbs/board.php?bo_table=04_01",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1041,7 +1040,7 @@
    "home": "https://tncfoundation.org/",
    "url": "https://tncfoundation.org/Notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1051,7 +1050,7 @@
    "home": "https://www.rhof.or.kr/",
    "url": "https://www.rhof.or.kr/",
    "group": "공공기관",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -1061,7 +1060,7 @@
    "home": "https://www.activistcoop.org/",
    "url": "https://www.activistcoop.org/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1071,7 +1070,7 @@
    "home": "https://gwanak.snua.or.kr/",
    "url": "https://gwanak.snua.or.kr/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -1081,7 +1080,7 @@
    "home": "https://www.climateforum.or.kr/",
    "url": "https://www.climateforum.or.kr/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1091,7 +1090,7 @@
    "home": "https://kmc.or.kr/",
    "url": "https://kmc.or.kr/head-quater-kmc/notice?mode=detail&pid=197981",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1101,7 +1100,7 @@
    "home": "https://www.greentransport.org/",
    "url": "https://www.greentransport.org/news",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1111,7 +1110,7 @@
    "home": "https://www.therighthands.or.kr/",
    "url": "https://www.therighthands.or.kr/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1121,7 +1120,7 @@
    "home": "https://lovemission.or.kr/",
    "url": "https://lovemission.or.kr/39",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1131,7 +1130,7 @@
    "home": "https://www.globalcitizenship.kr/",
    "url": "https://www.globalcitizenship.kr/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1141,7 +1140,7 @@
    "home": "https://kowinner.com/",
    "url": "https://kowinner.com/bbs/board.php?bo_table=notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1151,7 +1150,7 @@
    "home": "https://www.patriot.or.kr/",
    "url": "https://www.patriot.or.kr/kwa-374311",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1161,7 +1160,7 @@
    "home": "https://www.queran.or.kr/",
    "url": "https://www.queran.or.kr/46",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1171,7 +1170,7 @@
    "home": "https://ewhany.com/",
    "url": "https://ewhany.com/?cat=21",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -1181,7 +1180,7 @@
    "home": "https://www.insulationkorea.co.kr/",
    "url": "https://www.insulationkorea.co.kr/board/charity/board_list.php",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1191,7 +1190,7 @@
    "home": "https://woowa.janghak.org/",
    "url": "https://woowa.janghak.org/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -1201,7 +1200,7 @@
    "home": "https://jeongam.org/",
    "url": "https://jeongam.org/community/notice.php",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1211,7 +1210,7 @@
    "home": "https://skywell.or.kr/",
    "url": "https://skywell.or.kr/",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1221,7 +1220,7 @@
    "home": "https://www.kia.or.kr/",
    "url": "https://www.kia.or.kr/news/notice.php?ptype=list&code=notice&category=6",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1231,7 +1230,7 @@
    "home": "https://childhoodcancer.or.kr/",
    "url": "https://childhoodcancer.or.kr/notice",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1241,7 +1240,7 @@
    "home": "https://modukofdo.kr/",
    "url": "https://modukofdo.kr",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -1251,7 +1250,7 @@
    "home": "https://www.poyouth.or.kr/",
    "url": "https://www.poyouth.or.kr/program/kor/M616318315/board.do",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1261,7 +1260,7 @@
    "home": "https://www.koreahana.or.kr/",
    "url": "https://www.koreahana.or.kr/home/kor/main.do",
    "group": "공공기관",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1271,7 +1270,7 @@
    "home": "https://www.fowi.or.kr/",
    "url": "https://www.fowi.or.kr/user/bbs/bbsList.do?bbsManageId=12",
    "group": "공공기관",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1281,9 +1280,10 @@
    "home": "https://www.koswec.or.kr/",
    "url": "https://www.koswec.or.kr/koswec/job/marine/selectMarineList.do",
    "group": "공공기관",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
+   "partial": "RemoteDisconnected",
    "scope": "board"
   },
   {
@@ -1291,7 +1291,7 @@
    "home": "https://ktgf.or.kr/news/notice.php?boardid=notice",
    "url": "https://ktgf.or.kr/news/notice.php",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1301,7 +1301,7 @@
    "home": "https://scholarship.eumseong.go.kr/",
    "url": "https://scholarship.eumseong.go.kr/www/selectBbsNttList.do?bbsNo=1&key=18",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1311,7 +1311,7 @@
    "home": "https://janghak.songpa.go.kr/",
    "url": "https://janghak.songpa.go.kr/22",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1321,7 +1321,7 @@
    "home": "https://injae.gwd.go.kr/",
    "url": "https://injae.gwd.go.kr/",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -1331,7 +1331,7 @@
    "home": "https://ocjh.oc.go.kr/",
    "url": "https://ocjh.oc.go.kr/Content.php?basecode=24&mod=view&no=9402&page=1&table_id=notice&numofrecord=15",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1341,7 +1341,7 @@
    "home": "https://asanmirae.or.kr/",
    "url": "https://asanmirae.or.kr/main/",
    "group": "지역재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1351,7 +1351,7 @@
    "home": "https://lifesci.korea.ac.kr/lifesci/reference/notice.do",
    "url": "https://lifesci.korea.ac.kr/lifesci/reference/notice.do",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1361,7 +1361,7 @@
    "home": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1371,7 +1371,7 @@
    "home": "https://biochem.kangwon.ac.kr/biochem/community/undergraduate-notice.do",
    "url": "https://biochem.kangwon.ac.kr/biochem/community/undergraduate-notice.do",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 2,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1381,7 +1381,7 @@
    "home": "https://geo.cnu.ac.kr/notice/",
    "url": "https://geo.cnu.ac.kr/notice/",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 8,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1391,7 +1391,7 @@
    "home": "https://cte.jbnu.ac.kr/cte/3439/subview.do",
    "url": "https://cte.jbnu.ac.kr/cte/3439/subview.do",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 2,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1401,7 +1401,7 @@
    "home": "https://www.seoultech.ac.kr/service/info/janghak/",
    "url": "https://www.seoultech.ac.kr/service/info/janghak/",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 12,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1411,7 +1411,7 @@
    "home": "https://math.postech.ac.kr/bbs/board.php?bo_table=m08_05",
    "url": "https://math.postech.ac.kr/bbs/board.php?bo_table=m08_05",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1431,7 +1431,7 @@
    "home": "https://www.hongik.ac.kr/kr/newscenter/notice.do",
    "url": "https://www.hongik.ac.kr/kr/newscenter/notice.do",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 1,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1439,11 +1439,12 @@
   {
    "source": "중앙대",
    "home": "https://www.cau.ac.kr/cms/FR_CON/BoardList.do?BOARD_CATEGORY_NO=11&BOARD_SEQ=4&CONTENTS_NO=5&MENU_ID=100&P_TAB_NO=5&SITE_NO=2",
-   "url": "https://www.cau.ac.kr/cms/FR_CON/index.do?MENU_ID=1240",
+   "url": "https://www.cau.ac.kr/cms/FR_CON/BoardList.do?BOARD_CATEGORY_NO=11&BOARD_SEQ=4&CONTENTS_NO=5&MENU_ID=100&P_TAB_NO=5&SITE_NO=2",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
+   "partial": "응답 지연",
    "scope": "scholarship"
   },
   {
@@ -1451,7 +1452,7 @@
    "home": "https://ece.snu.ac.kr/community/schoarships",
    "url": "https://ece.snu.ac.kr/community/schoarships",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 4,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1461,7 +1462,7 @@
    "home": "https://ere.snu.ac.kr/bbs/board.php?bo_table=sub5_1",
    "url": "https://ere.snu.ac.kr/bbs/board.php?bo_table=sub5_1",
    "group": "대학",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1471,7 +1472,7 @@
    "home": "https://www.emons.co.kr/introduce/introduce07.php",
    "url": "https://www.emons.co.kr/introduce/introduce07.php",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "scholarship"
@@ -1481,7 +1482,7 @@
    "home": "https://www.hobansf.or.kr/kr/main",
    "url": "https://www.hobansf.or.kr/kr/news/notice/list",
    "group": "민간·재단",
-   "checked": "2026-12-19T23:06:37+09:00",
+   "checked": "2026-12-20T03:22:59+09:00",
    "count": 0,
    "rule": "2026-12-v3",
    "scope": "board"
@@ -1970,22 +1971,6 @@
    "sector": "민간·재단"
   },
   {
-   "id": "0c25dd9356ec6432",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "산단노동자녀장학금",
-   "org": "재단법인 안산인재육성재단",
-   "url": "https://www.ansanfys.orkr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "type": "등록금",
-   "condition": "○ 직전학기 성적이 백분율 환산점수 60점 이상 최소 12학점 이상 이수 · ○ 부모 중 1인이 공고일로부터 1년 이상 관내 산업단지 기업체에 재직중인 대학 신입생 또는 재학생○ 국내 소재 4년제 대학교 및 전문대학(교육부 학위인정직업전문학교포함) 29세 이하 신입생 및 재학생 · ○ 선발 공고일 현재 안산시에 주민등록을 두고 계속하여 3년 이상 거주하거나 합산 10년 이상 주민등록을 두고 거주하고 있는 대학생 · ○ 원격대학 및 온라인강의·교환학생·휴학생",
-   "benefit": "○ 연 200만원 이내 (타 장학금 수혜자는 연간 200만원 한도 내에서 등록금의 차액 지원)",
-   "documents": "○ 장학생 추청서○ 서약서○ 개인정보 및 영상정보 수집이용 동의서○ 주민등록초본(주소변동이력 전체포함주민번호 공개) 1부○ 대학교 직전학기 성적증명서(백분율 표기)○ 산단노동자 부모 중 1인의 재직증명서○ 가족관계증명서(부 또는 모 명의로 발급) 1부※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "id": "0c752a8776c64e51",
    "auto": true,
    "registry": true,
@@ -2258,7 +2243,7 @@
    "url": "https://www.donga.ac.kr/article/bbs-63/8584066",
    "first": "2026-12-18T16:19:39+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2027-01-08",
    "start": "2026-12-11",
    "method": "등기우편 관련 안내가 있습니다. 소인과 도착 기준을 구분해 확인하세요.",
@@ -2417,23 +2402,6 @@
    "condition": "○ 전학년 평균 학점 2.5 이상 · ○ 북한이탈주민인 대학생 또는 북한이탈주민의 한국 국적 자녀(제3국/국내 출생 포함)○ 국내 4년제 국립/사립대학에 재학하고 편입/초과학기 등 이유로 등록금을 자부담하는 자○ 물망초에서 실시하는 프로그램에 적극적으로 참여 가… · ○ 타 기관으로부터 학비 장학금 중복 수혜 시 지원 배제※ 기관확인필요",
    "benefit": "○ 최대 200만원 한도 내 본인이 부담한한 학비 지원(1회)",
    "documents": "○ 북한이탈주민확인서○ 장학금 신청서○ 자기소개서○ 개인정보 수집 및 이용 동의서○ 재학증명서○ 성적증명서○ 등록금 납입 영수증○ 기타 신청서에 기재한 사항 중 증명이 필요한 서류 일체※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
-   "id": "17d0ce6cd2d49d07",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "예체능장학금",
-   "org": "(재)무안군승달장학회",
-   "url": "http://www.muan.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "amount": 150.0,
-   "money": "1인당150만 원",
-   "condition": "○ 직전학기 평균성적 C학점 이상인 재학생·복학생 · ○ 예체능(미술/음악/체육/기타) 분야에 소질과 재능이 뛰어나도 단위이상 대회에서 입상한 자 2025년 이후 전국대회 및 전남광주통합특별시대회 3위 이내(장려상 포함) 입상자 또는 이와 동등한 요건의 수상자○ 위 조건 신청인… · ○ 공고일 현재 부모가 무안군에 주소를 두고 1년 이상 계속 거주하거나 부모 중 한 사람이 무안군에 주소를 두고 5년 이상 계속 거주한 군민의 자녀 (보호자(부/모)가 사망한 경우 학생 본인의 주소 확인) · ○ 1세대 1명 선발○ 2025년 하반기 또는 2026년 상반기 승달장학금 수혜자○ 학생 본인이 소득자인 경우(파트타임 제외)○ 방송통신대/사이버대학 등 원격대학/외국 소재 학교에 재학중인 학생 제외○ 외국 소재 학교에 재학…",
-   "benefit": "○ 1인당 150만원",
-   "documents": "○ 장학금 지원신청서○ 개인정보 수집·이용 및 제3자 제공·조회 동의서○ 주민등록등·초본○ 가족관계증명서○ 건강보험료납부확인서○ 건강보험자격확인서 또는 자격득실확인서○ 지방세세목별과세증명서○ 재학증명서○ 성적증명서○ 특기자 실적 증명 서류※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
    "id": "1860ba32ea0fbea3",
@@ -2620,7 +2588,7 @@
    "sector": "민간·재단",
    "school": "충남대",
    "posted": "2026-11-17",
-   "detailAt": "2026-12-18T22:48:55+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "type": "생활비"
   },
   {
@@ -2912,23 +2880,6 @@
    "sector": "국가"
   },
   {
-   "id": "28256171d8a7a1ac",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "성적우수장학금",
-   "org": "(재)무안군승달장학회",
-   "url": "http://www.muan.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "amount": 150.0,
-   "money": "1인당150만 원",
-   "condition": "○ 직전학기(2026년 1학기) 평균 성적이 B학점 이상인 자※ 특정대학 B학점이 2.7 기준인 대학은 신청서 접수 시 유의바람 · ○ 대학에 입학하였거나 재학 중인 자 · ○ 공고일 현재 부모가 무안군에 주소를 두고 1년 이상 계속 거주하거나 부모 중 한 사람이 무안군에 주소를 두고 5년 이상 계속 거주한 군민의 자녀 (보호자(부/모)가 사망한 경우 학생 본인의 주소 확인) · ○ 1세대 1명 선발○ 2025년 하반기 또는 2026년 상반기 승달장학금 수혜자○ 학생 본인이 소득자인 경우(파트타임 제외)○ 방송통신대/사이버대학 등 원격대학/외국 소재 학교에 재학중인 학생 제외○ 외국 소재 학교에 재학…",
-   "benefit": "○ 1인당 150만원",
-   "documents": "○ 장학금 지원신청서○ 개인정보 수집·이용 및 제3자 제공·조회 동의서○ 주민등록등·초본○ 가족관계증명서○ 건강보험료납부확인서○ 건강보험자격확인서 또는 자격득실확인서○ 지방세세목별과세증명서○ 재학증명서○ 성적증명서※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "revision": 2,
    "id": "282b56182fa572b9",
    "title": "[학부] 2027년도 KC미래장학재단 장학생 모집 안내(~12/20(일))",
@@ -3016,7 +2967,7 @@
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
    "posted": "2026-10-08",
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2026-10-28"
   },
   {
@@ -3201,23 +3152,6 @@
    "sector": "교외"
   },
   {
-   "id": "304ef19aa4ec3863",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "다자녀장학금",
-   "org": "(재)무안군승달장학회",
-   "url": "http://www.muan.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "money": "150만 원",
-   "amount": 150.0,
-   "condition": "○ 대학에 입학하였였거나 재학 중인 자로서 다자녀 가구(본인 포함 3자녀 이상)의 자녀 · ○ 공고일 현재 부모가 무안군에 주소를 두고 1년 이상 계속 거주하거나 부모 중 한 사람이 무안군에 주소를 두고 5년 이상 계속 거주한 군민의 자녀 (보호자(부/모)가 사망한 경우 학생 본인의 주소 확인) · ○ 1세대 1명 선발○ 2025년 하반기 또는 2026년 상반기 승달장학금 수혜자○ 학생 본인이 소득자인 경우(파트타임 제외)○ 방송통신대/사이버대학 등 원격대학/외국 소재 학교에 재학중인 학생 제외○ 최근 1년간 수혜가정 …",
-   "benefit": "○ 150만원",
-   "documents": "○ 장학금 지원신청서○ 개인정보 수집·이용 및 제3자 제공·조회 동의서○ 주민등록등·초본○ 가족관계증명서○ 건강보험료납부확인서○ 건강보험자격확인서 또는 자격득실확인서○ 지방세세목별과세증명서○ 재학증명서※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "id": "30fe27328912b21c",
    "auto": true,
    "registry": true,
@@ -3326,7 +3260,7 @@
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
    "posted": "2026-11-25",
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "type": "생활비"
   },
   {
@@ -3411,23 +3345,6 @@
    "documents": "※ 홈페이지 참고"
   },
   {
-   "id": "362546eca465be12",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "보금자리장학생",
-   "org": "(재)보성군장학재단",
-   "url": "https://www.boseong.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-24",
-   "end": "2026-09-11",
-   "money": "200만 원",
-   "amount": 200.0,
-   "condition": "○ 국민기초 생활 수급자 및 차상위 계층의 자녀(1순위)○ 장애인 또는 장애인가정 자녀 의사상자의 자녀(2순위)○ 한부모(조손)·다문화·새터민(북한이탈주민)가정의 자녀(3순위)○ 시설 입소자 및 산업체 근로 청소년(4순위)○… · ○ 2026년 상반기 장학금 지원액이 200만원 이하인 대학생은 상반기 장학금 지원액 포함 200만원 범위 내에서 하반기 신청 가능○ 고등교육법 제2조에 따른 대학교의 재학생 · ○ 본인 및 부모(친권자)가 공고일 현재 보성군에 1년 이상 주소를 두고 실제 거주하고 있는 세대의 손·자녀※ 대학생 본인은 타 지역에 주소를 두고 있어도 신청 가능 · ○ 한국장학재단(국가) 등으로부터 학비 등을 지원받는 육사/해사/공사/경찰대등의 학생 및 등록금 납입 총액이 20만원 이하인 대학생(전문대생 포함)○ 정규 학제 기간을 초과하여 재학 중인 학생○ 대학원생 및 국외 유학생○ 개…",
-   "benefit": "○ 200만원",
-   "documents": "○ 장학금 지원 신청서○ 등록금 납입증명서○ 주민등록등본○ 가족관계증명서○ 재학증명서○ 장학생 추천서○ 건강보험료 납부확인서 및 건강보험 자격확인서○ 신청인 서약서○ 개인정보 수집·이용 및 제공·조회 동의서○ 통장사본○ 에세이○ 기타 가점서류○ 복지대상자임을 확인할 수 있는 해당 증명서※ 자세한 사항은 …"
-  },
-  {
    "id": "366dce7cff023caf",
    "auto": true,
    "registry": true,
@@ -3443,24 +3360,6 @@
    "condition": "○ 직전학기 성적 2.0(C0) 이상인 학생 · ○ 저소득층 가정 학생 · ○ 학생 또는 부모 중 한 사람이 등록장애인(심하지 않은 장애 / 심한 장애)의 저소득층 가정 학생※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 관내 소재 초·중·고등학교 재학생 또는 졸업자○ 장학생 선발 공고일 기준 장학생 또는 장학생의 보호자(부모/조부모/외조부모/실양육자)가 공주시에 1년 이상 계속해서 주민등록을 둔 자 · ○ 공고일 기준 휴학생○ 1가구당 1자녀○ 1인당 1개 분야 선발※ 자세한 사항은 첨부파일 또는 홈페이지 참고",
    "benefit": "○ 100만원(생활비성 장학금)",
    "documents": "○ 장학금 추천·신청서○ 개인정보 수집·이용·제공 및 조회 동의서○ 주민등록 등본 또는 초본○ 가족관계증명서○ 재학증명서○ 통장 사본○ 장애인 등록증 사본 또는 장애인 증명서○ 성적증명서○ 저소득층 가정 확인 서류○ 공주시 관내 학교 졸업증명서※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
-   "id": "368c0f115f737d50",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "모범장학생",
-   "org": "재단법인 강서구장학회(서울)",
-   "url": "http://janghak.gangseo.seoul.kr",
-   "sector": "지자체",
-   "start": "2026-09-02",
-   "end": "2026-09-11",
-   "type": "등록금",
-   "money": "최대200만 원",
-   "amount": 200.0,
-   "condition": "○ 평균 학점 B학점 이상 (4.5만점 3.0이상 / 4.3만점 2.8점 이상) · ○ 품행이 단정하고 타의 모범이 되는 대학생 · ○ 장학생 선발 공고일 현재 강서구에 1년 이상 계속 거주 (주민등록표 상 2026.8. 17. 이전 전입자) · ○ 2025년 이후 (재)강서구장학회 장학생으로 선발된 학생(지역사회기여 장학생 제외)○ 2025년~2026년 귀뚜라미 장학생으로 선발된 학생○ 국가 또는 지자체/타 재단/학교 등으로부터 등록금 전액을 지원 받은 대학생○ 방…",
-   "benefit": "○ 최대 200만원※ 타 장학금을 지급 받은 대학생은 등록금을 초과하지 않는 범위 내에서 타 장학금을 제외한 금액을 지원",
-   "documents": "○ 개인정보제공 동의서 1부○ 서약서 1부○ 자기소개서 1부○ 장학생 추천서 (거주지 관할 동장) 1부○ 체크리스트 1부○ 장학생 신청서 1부○ 주민등록등본(동거인 포함) 1부○ 부 또는 모 기준 가족관계증명서(상세) 1부○ 학생 주민등록초본 1부○ 재학증명서 1부○ 2026년 1학기 성적증명서 1부○ …"
   },
   {
    "id": "36b4a62c494647f9",
@@ -3508,23 +3407,6 @@
    "condition": "○ 2026년 1학기 평점 평균 2.5학점 이상(복학생은 직전학기 성적) · ○ 5자녀 이상 가구 자녀 중 대학 재학생 · ○ 관내(관외) 대학교 재학생: 본인 또는 보호자 (부모 중 1인)의 주소가 공고일 기준 6개월(1년) 이상 익산시에 연속하여 주소를 두고 있는 자 · ○ 사이버 대학·직업전문대학·국외대학·학점은행제 제외○ 휴학생·대학원생·외국인 학생·교환학생 제외○ 익산사랑 장학금 다자녀 분야와 중복 불가",
    "benefit": "○ 학기당 100만원",
    "documents": "○ 장학생 지원서○ 개인정보 수집이용 동의서○ 본인/부 또는 모의 주민등록 초본○ 가족관계증명서○ 성적증명서○ 재학증명서○ 통장 사본※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
-   "id": "38d7ca194bd2043a",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "행복둥지장학생",
-   "org": "(재)보성군장학재단",
-   "url": "http://www.boseong.go.kr/",
-   "sector": "지자체",
-   "start": "2026-08-24",
-   "end": "2026-09-11",
-   "money": "200만 원",
-   "amount": 200.0,
-   "condition": "※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 실제 귀농 귀촌하여 생활하고 있는 가구의 학생 · ○ 본인 및 부모(친권자)가 공고일 현재 보성군에 1년 이상 주소를 두고 실제 거주하고 있는 세대의 손·자녀※ 대학생 본인은 타 지역에 주소를 두고 있어도 신청 가능 · ○ 한국장학재단(국가) 등으로부터 학비 등을 지원받는 육사/해사/공사/경찰대등의 학생 및 등록금 납입 총액이 20만원 이하인 대학생(전문대생 포함)○ 정규 학제 기간을 초과하여 재학 중인 학생○ 대학원생 및 국외 유학생○ 개…",
-   "benefit": "○ 200만원",
-   "documents": "○ 장학금 지원 신청서○ 등록금 납입증명서○ 주민등록등본○ 가족관계증명서○ 재학증명서○ 장학생 추천서○ 건강보험료 납부확인서 및 건강보험 자격확인서○ 신청인 서약서○ 개인정보 수집·이용 및 제공·조회 동의서○ 통장사본○ 에세이○ 기타 가점서류○ 귀농·귀촌확인서(읍면장 확인)※ 자세한 사항은 첨부파일 또는…"
   },
   {
    "id": "39eade5e85295f31",
@@ -3637,22 +3519,6 @@
    "condition": "○ 26년도 1학기 성적 평점 2.0(4.5만점) 이상○ 최종학년 재학중인 자 6학점 이상 이수 · ○ 25년도 대학생으로 재학기간 중 예체능(음/미/체 등) 도 단위 이상 대회에서 3위 이상 입상(도민체전 및 생활체육대회는 제외하며 지원분야는 별도 문의) · ○ 공고일(2026. 7. 8.) 기준으로 부 또는 모(부모가 없는 경우 보호자)가 주민등록을 계속하여 2년 이상 울진군에 두고 실거주중인 자 · ○ 대학원 및 정규대학 교육과정을 초과하여 재학중인 자○ 동일학년에 한해 휴학 전 울진군 대학생장학금을 지급받은 복학생○ 사이버대학/방송통신대학/인터넷학점은행제 재학생○ 2026년 울진사랑특별장학금 수여자○ 소급적용 불가※ …",
    "benefit": "○ 1위 300만원○ 2위 250만원○ 3위 200만원",
    "documents": "○ 대학생 장학금 신청서 1부○ 재학증명서 1부○ 성적증명서 1부○ 학생 주민등록초본 1부○ 부모(보호자) 주민등록초본 1부○ 학생 가족관계 증명서 1부○ 보호자 통장사본 1부○ 개인정보 수집·이용·제공 및 조회 동의서 1부○ 장학생 추천서 1부○ 입상근거서류 1부※ 자세한 사항은 첨부파일 또는 홈페이지…"
-  },
-  {
-   "id": "3b7a9cabf99b6abb",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "안산꿈키움장학생(우수장학생)",
-   "org": "재단법인 안산인재육성재단",
-   "url": "https://www.ansanfys.orkr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "type": "등록금",
-   "condition": "○ 직전학기 백분율 환산점수가 90점 이상이면서 최소 12학점 이상 이수한 자 · ○ 국내 소재 대학교 및 전문대학(교육부 학위인정직업전문학교 포함) 29세 이하 신입생 및 재학생※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 선발 공고일 현재 안산시에 주민등록을 두고 계속하여 3년 이상 거주하거나 합산 10년 이상 주민등록을 두고 거주하고 있는 대학생 · ○ 퇴학·정학·휴학처분을 받거나 자퇴·군입대·건강장애 등 기타 사유로 학업을 중단하거나 계속할 수 없을 경우○ 국가·자치단체·학교 등으로부터 등록금 전액을 지원받는 경우 선발 제외",
-   "benefit": "○ 1개 학기 등록금 (200만원 한도 내 지급)",
-   "documents": "○ 장학생 신청서○ 서약서○ 개인정보 및 영상정보 수집이용 동의서○ 본인 주민등록초본 1부 (주소변동이력 전체 포함)○ 직전학기 성적증명서(백분율 표기)※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
    "id": "3c007ba1f127a7cc",
@@ -3891,7 +3757,7 @@
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
    "posted": "2026-10-26",
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "sector": "민간·재단"
   },
   {
@@ -3937,21 +3803,6 @@
    "condition": "○ 직전학기 성적이 평점평균 4.5만점 3.0이상(4.3만점은 2.8)○ 12학점 이상 이수하여야 하며 계절 학기는 제외 · ○ 건강보험료 평균 납입금이 2026년도 기준 중위소득 65% 이하인 자(신청자와 동일주소 가족 및 직계가족) · ※ 기관확인필요 · ○ 공고일 기준 전남광주통합특별시 북구에 1년 이상 주민등록을 두고 거주하고 있는 구민 또는 그 자녀 · ○ 2025년 북구장학금 수혜자○ 2026년 타 북구장학금(통장자녀 장학금 등) 수혜자○ 공고일 기준 휴학 중인 학생 및 정규학기를 초과한 학생○ 공고일 기준 직전학기에 해외대학 재학생(교환학생 포함)○ 고등교육법 제2조의 …",
    "benefit": "○ 종합대학생 : 200만원○ 전문대학생 : 150만원",
    "documents": "○ 장학생 신청서 1부○ 개인정보 수집·이용·제공 및 조회 동의서 1부○ 주민등록등본 1부○ 재학증명서 1부○ 본인명의 통장사본 1부○ 2026학년도 1학기 성적증명서○ 건강보험료 납부확인서 1부○ 건강보험증 사본 또는 건강보험자격확인서 1부○ 가정환경·세대구성 관련 증명서※ 자세한 사항은 첨부파일 또는…"
-  },
-  {
-   "id": "4901272ac439cbb7",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "미래인재장학금",
-   "org": "(재)보성군장학재단",
-   "url": "http://www.boseong.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-24",
-   "end": "2026-09-11",
-   "condition": "○ (재)보성군장학재단 미래인재 장학생으로 기선정된 학생(상반기 미신청자)으로 직전 학기 성적 ‘B’학점 이상 유지한 학생○ 4.3만점 2.7점/ 4.5만점 3.0 이상 · ※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ※ 기관확인필요 · ○ 본인 및 부모(친권자)가 공고일 현재 1년 이상 보성군에 주소를 두고 있는 대학생(대학생 본인은 타 지역 주소 인정) · ○ 한국장학재단(국가) 등으로부터 학비 등을 지원받는 육사/해사/공사/경찰대등의 학생 및 등록금 납입 총액이 20만원 이하인 대학생(전문대생 포함)○ 정규 학제 기간을 초과하여 재학 중인 학생○ 대학원생 및 국외 유학생○ 개…",
-   "benefit": "○ 200만원 (대학 4년간 매년 지급/ 단 6년제 대학은 6년 지급)",
-   "documents": "○ 장학금 지원 신청서○ 주민등록등본○ 가족관계증명서○ 직전학기 성적증명서○ 재학증명서○ 장학생 추천서○ 건강보험료 납부확인서 및 건강보험 자격확인서○ 신청인 서약서○ 개인정보 수집·이용 및 제공·조회 동의서○ 통장사본○ 에세이○ 기타 가점서류※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
    "id": "4972142c1751a368",
@@ -4160,21 +4011,6 @@
    "start": "2026-12-21",
    "type": "생활비",
    "method": "온라인 신청 절차와 제출 서류는 원문에서 확인하세요."
-  },
-  {
-   "id": "4f465fdf45a7174b",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "소아·청소년 당뇨인 푸른빛 희망 장학금",
-   "org": "사단법인 한국소아당뇨인협회",
-   "url": "https://cafe.naver.com/iddm",
-   "sector": "교외",
-   "start": "2026-06-15",
-   "end": "2026-09-11",
-   "condition": "○ 3세~24세(2003.1.1생부터 2023.12.31까지의 출생자)○ 당뇨병 환자 중 인슐린을 투여하는 당뇨병 환자(1형·2형 모두 가능) 및 췌장장애인※ 2형당뇨병의 경우 경구약 복용과 인슐린 투여를 같이 해야 지원가능 · ○ 2012년 이후 현금/인슐린펌프 교육장학금 등 포함 1회라도 장학금 수여 이력이 있는 경우 장학금 지원사업 신청 제한○ 타 기관에서 해당년도(2025년·2026년)에 장학금을 지원받은 사람은 제외※ 협회 추천 장학생은 별…",
-   "benefit": "○ 1인당 현금 150만원 지원 및 현물 30만원 상당 지원",
-   "documents": "○ 2027학년도 푸른빛 희망 장학금 지원 신청서○ 신청 동기 및 사용 계획○ 지원 추천서○ 개인정보 수집 및 이용·제3자 제공 동의서○ 병원 진단서·소견서·소모성재료처방전·췌장장애등록증 중 택 1○ 주민등록등본○ 가족관계증명서○ 소득금액증명원○ 한부모가족증명서(해당자)○ 수급자증명서(해당자)○ 차상위증…"
   },
   {
    "id": "4fb7022d0f4b5766",
@@ -4404,21 +4240,6 @@
    "condition": "○ 직전학기 성적이 평균 70점 이상이거나 C학점 이상인 자 (P(Pass) 미포함) · ○ 2026년 가구별 기준중위소득 100% 이하 · ○ 대학(교)에 재학 중인 학생 (대학 소재지는 상관 없음) · ○ 공고일 현재 대구시에 거주(주민등록 확인)※ 공고일 현재 부모는 대구시에 주민등록상 주소를 두고 있으나 학생은 대구시 외의 지역에 주소를 둔 경우 선발 제외 · ○ 공고일 현재 휴학 중인 자/학비면제자○ 외국대학에 재학 중인 자○ 정규학기 초과 등록 재학생(휴학기간 제외)○ 사이버(원격)대학/ 방송통신대학/ 기능대학/ 기술대학/ 한국농수산대학/ 학점은행제 등 재학생○ 2026년 2학…",
    "benefit": "○ 대학생 최대 200만원(타 장학금 수령액 공제)※ 변동될 수 있음※ 장학금은 2026년도 실 납부액을 초과할 수 없음",
    "documents": "○ 신청서○ 개인정보 수집 및 이용동의서○ 통장사본○ 재학증명서○ 수업료 납부 확인서○ 성적증명서○ 2026년도 장학금 수혜(미수혜) 확인서○ 장학금 수혜(미수혜) 관련 서약서○ 기타 소득 적합여부 확인을 위해 필요한 서류※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
-   "id": "54dbe31b9266c905",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "특별장학생(안산상공회의소)",
-   "org": "재단법인 안산인재육성재단",
-   "url": "https://www.ansan.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "condition": "○ 직전학기 백분율 환산점수 60점 이상 및 최소 12학점 이상 이수 · ○ 안산상공회의소 상공회비 납부사(2025년도 기준) 재직중인 근로자 본인 및 자녀○ 국내 소재 4년제 대학교 및 전문대학(교육부 학위인정직업전문학교포함) 2학기 이상 수료한 재학생 · ○ 선발 공고일 현재 안산시에 주민등록을 두고 거주 · ○ 원격대학 및 온라인강의/교환학생/휴학생",
-   "benefit": "○ 연 150만원 이내(생활장학금)",
-   "documents": "○ 특별장학생 신청서 각 1부○ 서약서 1부○ 개인정보 및 영상정보 수집 이용 동의서 1부○ 재직증명서 1부○ 안산상공회의소 회원증 사본 1부○ 학생 주민등록초본 1부○ 대학교 직전 학기 성적증명서 1부○ 재학증명서 1부○ 본인 통장사본 1부○ 추가 서류 (해당자)※ 자세한 사항은 첨부파일 또는 홈페이지…"
   },
   {
    "revision": 2,
@@ -4658,7 +4479,7 @@
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
    "posted": "2026-11-27",
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2026-12-24",
    "time": "15:00",
    "start": "2026-11-25",
@@ -4761,7 +4582,7 @@
    "url": "https://www.dongguk.edu/article/JANGHAKNOTICE/detail/26767234",
    "first": "2026-12-18T16:07:45+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "sector": "민간·재단"
   },
   {
@@ -4898,23 +4719,6 @@
    "documents": "※ 홈페이지 참고"
   },
   {
-   "id": "63da44fe9e3db219",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "다문화장학금",
-   "org": "(재)무안군승달장학회",
-   "url": "http://www.muan.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "money": "150만 원",
-   "amount": 150.0,
-   "condition": "○ 다문화가정의 자녀로 확인된 학생 · ○ 공고일 현재 부모가 무안군에 주소를 두고 1년 이상 계속 거주하거나 부모 중 한 사람이 무안군에 주소를 두고 5년 이상 계속 거주한 군민의 자녀 (보호자(부/모)가 사망한 경우 학생 본인의 주소 확인) · ○ 1세대 1명 선발○ 2025년 하반기 또는 2026년 상반기 승달장학금 수혜자○ 학생 본인이 소득자인 경우(파트타임 제외)○ 방송통신대/사이버대학 등 원격대학/외국 소재 학교에 재학중인 학생○ 외국 소재 학교에 재학 중인…",
-   "benefit": "○ 150만원",
-   "documents": "○ 장학금 지원신청서○ 개인정보 수집·이용 및 제3자 제공·조회 동의서○ 주민등록등·초본○ 가족관계증명서○ 건강보험료납부확인서○ 건강보험자격확인서 또는 자격득실확인서○ 지방세세목별과세증명서○ 재학증명서○ 성적증명서○ 다문화 가정임을 증명할 수 있는 서류※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "id": "64c55768bf309192",
    "title": "[육성] 2026학년 선취업 후학습자 학습권 보장을 위한 장학생 추천",
    "url": "https://geo.cnu.ac.kr/notice/?vid=1270",
@@ -5029,23 +4833,6 @@
    "documents": "○ 장학생 신청서○ 장학생 추천서○ 개인정보 수집·이용·제공 동의서○ 재학증명서○ 성적증명서○ 주민등록등본○ 가족관계증명서○ 통장사본※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
-   "id": "67283b2c11d22ccb",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "주거비장학금",
-   "org": "(재)무안군승달장학회",
-   "url": "https://www.muan.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "money": "150만 원",
-   "amount": 150.0,
-   "condition": "○ 한국장학재단 소득분위 기준 6분위 이내의 대학생 · ○ 전남광주통합특별시지역 외 지역 대학에 입학하였거나 재학 중인 자로서 장학금 공고일 이후까지 기숙사 또는 학교 인근 거주 증빙이 가능한 자 · ○ 공고일 현재 부모가 무안군에 주소를 두고 1년 이상 계속 거주하거나 부모 중 한 사람이 무안군에 주소를 두고 5년 이상 계속 거주한 군민의 자녀 (보호자(부/모)가 사망한 경우 학생 본인의 주소 확인) · ○ 1세대 1명 선발○ 2025년 하반기 또는 2026년 상반기 승달장학금 수혜자○ 학생 본인이 소득자인 경우(파트타임 제외)○ 방송통신대/사이버대학 등 원격대학/외국 소재 학교에 재학중인 학생 제외○ 외국 소재 학교에 재학…",
-   "benefit": "○ 150만원",
-   "documents": "○ 장학금 지원신청서○ 개인정보 수집·이용 및 제3자 제공·조회 동의서○ 주민등록등·초본○ 가족관계증명서○ 재학증명서○ 성적증명서○ 학자금 지원구간통지서○ 부동산 임대차계약서 또는 기숙사 입사 증빙서류※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "id": "6737bae807d0fca8",
    "auto": true,
    "registry": true,
@@ -5134,23 +4921,6 @@
    "documents": "○ 신청서○ 개인정보수집·이용·제공 및 조회동의서○ 주민등록등본(주소 이력 포함)○ 성적증명서○ 재학증명서○ 가족관계증명서/제적등본 또는 기본증명서※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
-   "id": "6962456441c71d66",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "성적우수 장학생",
-   "org": "(재)보성군장학재단",
-   "url": "https://www.boseong.go.kr",
-   "sector": "지자체",
-   "start": "2022-08-24",
-   "end": "2026-09-11",
-   "money": "200만 원",
-   "amount": 200.0,
-   "condition": "○ 직전학년 성적 B학점 이상인 재학생○ 4.3만점 2.7점 / 4.5만점 3.0 이상※ 편입생 및 재입학생은 이전에 다녔던 대학의 직전 학기 성적 · ※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 고등교육법 제2조에 따른 대학교의 재학생○ 2026년 상반기 장학금 지원액이 200만원 이하인 대학생은 상반기 장학금 지원액 포함 200만원 범위 내에서 하반기 신청 가능○ 교육비 납입액이 20만원 이상인 학생 · ○ 본인 및 부모(친권자)가 공고일 현재 보성군에 1년 이상 주소를 두고 실제 거주하고 있는 세대의 손·자녀 (대학생 본인은 타 지역에 주소를 두고 있어도 신청 가능) · ○ 한국장학재단(국가) 등으로부터 학비 등을 지원받는 육사/해사/공사/경찰대등의 학생 및 등록금 납입 총액이 20만원 이하인 대학생(전문대생 포함)○ 정규 학제 기간을 초과하여 재학 중인 학생○ 대학원생 및 국외 유학생○ 개…",
-   "benefit": "○ 200만원",
-   "documents": "○ 장학금 지원 신청서○ 등록금 납입증명서○ 주민등록등본○ 가족관계증명서○ 직전학기 성적증명서○ 재학증명서○ 장학생 추천서○ 건강보험료 납부확인서 및 건강보험 자격확인서○ 신청인 서약서○ 개인정보 수집·이용 및 제공·조회 동의서○ 통장사본○ 에세이○ 기타 가점서류※ 자세한 사항은 첨부파일 또는 홈페이지 …"
-  },
-  {
    "revision": 2,
    "id": "6a931894c7d2dfe6",
    "title": "2027년도 제14기 운해장학생 신청 안내 (신청기한: 2026. 12. 21. 17시까지)",
@@ -5189,7 +4959,7 @@
    "url": "https://www.dongguk.edu/article/JANGHAKNOTICE/detail/26767263",
    "first": "2026-12-18T16:07:45+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00"
+   "detailAt": "2026-12-20T03:22:59+09:00"
   },
   {
    "revision": 2,
@@ -5678,7 +5448,7 @@
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
    "posted": "2026-10-26",
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2026-11-10",
    "sector": "민간·재단"
   },
@@ -5691,7 +5461,7 @@
    "first": "2026-12-18T16:07:45+09:00",
    "auto": true,
    "posted": "2026-12-10",
-   "detailAt": "2026-12-18T16:19:39+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2027-01-07",
    "sector": "국가"
   },
@@ -5847,26 +5617,6 @@
    "detailAt": "2026-12-18T16:45:08+09:00"
   },
   {
-   "id": "7cf27d052ef1b7cb",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "장학생",
-   "org": "(재)한원장학회",
-   "url": "https://www.data.go.kr/data/15028252/fileData.do",
-   "sector": "민간·재단",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "gpa": {
-    "4.5": 3.5
-   },
-   "money": "150만 원",
-   "amount": 150.0,
-   "condition": "○ 직전학기 및 전체학기 평점평균 3.5/4.5 이상인 자 · ○ 총(학교)장의 추천을 받은 자○ 타 장학금을 받거나 이와 유사한 학비감면 혜택을 받고있지 아니한 자 우선권 · ○ 과거 한원장하금 수혜자는 지원불가○ 타 교외 장학재단 장학금 수혜자 지원불가 (국가장학금 제외)",
-   "benefit": "○ 150만원",
-   "documents": "○ 장학금 신청서○ 서약서○ 성적증명서 1부○ 교육비납입증명서 1부○ 주민등록등본 1부○ 행정정보 공동이용 사전동의서※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "id": "7e0f02d0ee58a7d1",
    "auto": true,
    "registry": true,
@@ -5985,21 +5735,6 @@
    "documents": "※ 기관확인필요"
   },
   {
-   "id": "808ae8021fa2631c",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "희망드림장학금",
-   "org": "(재)보성군장학재단",
-   "url": "http://www.boseong.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-24",
-   "end": "2026-09-11",
-   "condition": "○ (대학 재학생) 직전학기 성적 B학점 이상 유지한 학생 (2.7/4.3 3.0/4.5) · ※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ SKY 등 우수대학교 및 우수학과에 진학한 자○ 우수대학교 : 서울대·고려대·연세대·카이스트·포항공과대학교·한국에너지공과대학교○ 우수학과 : 치/의예과·한의학·수의학과·약학과 · ○ 공고일 현재 본인 및 부모(친권자)가 보성군에 1년 이상 주민등록을 두고 실제 거주하고 있는 세대의 손자녀※ 대학생 본인은 타지역 거주 가능※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 한국장학재단(국가) 등으로부터 학비 등을 지원받는 육사/해사/공사/경찰대등의 학생 및 등록금 납입 총액이 20만원 이하인 대학생(전문대생 포함)○ 정규 학제 기간을 초과하여 재학 중인 학생○ 대학원생 및 국외 유학생○ 개…",
-   "benefit": "○ 200만원 (4년간 매년 지급)※ 6년제 대학은 6년 지급",
-   "documents": "○ 장학금지원신청서○ 가족관계증명서○ 직전학기 성적증명서○ 장학생추천서○ 재학증명서(대학생)○ 건강보험료 납부확인서 및 건강보험 자격확인서(최근 3개월)○ 신청인 서약서○ 개인정보수집이용 및 제공조회 동의서○ 통장사본○ 에세이○ 기타 가점 서류※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "id": "812b13bfc4a1c45c",
    "auto": true,
    "registry": true,
@@ -6042,7 +5777,7 @@
    "url": "https://www.donga.ac.kr/article/bbs-63/8584065",
    "first": "2026-12-18T16:19:39+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00"
+   "detailAt": "2026-12-20T03:22:59+09:00"
   },
   {
    "id": "82b4855bba6a1f3b",
@@ -6171,22 +5906,6 @@
    "condition": "○ 신청일 현재 기준 다문화가정·다자녀가정(3자녀 이상)·기초수급자·차상위계층·장애(1~4등급)학생·한부모가정·새터민가정 어느 하나에 해당하는 재학생○ 해당연도 대학 등록금을 납부한 대학교 휴학생·졸업생 신청 가능 · ○ 현재 발전소 주변지역에 주민등록을 두고 거주하고 있으면서 모집 공고일을 포함하여 10년 이내 실거 주기간이 연속 또는 합산 5년 이상 되는 주민 또는 그 자녀 · ○ 국가공무원 수당 등에 관한 규정 또는 지방공무원 수당 등에 관한 규정 제 11조의 규정에 따라 자녀의 학비보조수당을 지급받고 있는 공무원의 자녀 및 한국동서발전(주)의 직원 및 그 자녀",
    "benefit": "○ 300만원",
    "documents": "※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
-   "id": "85d6e4938c9c32af",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "산업체노동자장학생",
-   "org": "재단법인 안산인재육성재단",
-   "url": "https://www.ansanfys.orkr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "type": "등록금",
-   "condition": "○ 공고일 현재 산업체노동자 장학생 협약체결 대학에 재학중인 학생으로 경기도내 산업체에 계속하여 6개월 이상 경기과학기술대 / 신안산대 / 안산대 / 한국공학대 / 장안대○ 34세 이하(1992. 1. 1. 이후 출생자) 대… · ○ 공고일 현재 계속하여 3년 이상 주민등록을 두거나 합산 10년 이상 주민등록을 두고 거주하는 대학생 · ○ 산업체에서 퇴사한 경우(경기도 내 타기업체로 3개월 이내에 이직한 경우 제외)※ 자세한 사항은 첨부파일 또는 홈페이지 참고",
-   "benefit": "○ 200만원 한도 내 1개 학기 등록금",
-   "documents": "○ 산업체노동자 장학생 추천서○ 직전학기 성적증명서○ 건강보험료 납부확인서○ 서약서○ 개인정보 및 영상정보 수집·이용 동의서○ 재직증명서 원본○ 본인 주민등록표 초본 1부※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
    "id": "86927fd5cee09bbc",
@@ -6372,7 +6091,7 @@
    "url": "https://www.donga.ac.kr/article/bbs-63/8583940",
    "first": "2026-12-18T16:19:39+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2027-01-05",
    "time": "17:00",
    "start": "2026-12-01",
@@ -6741,23 +6460,6 @@
    "sector": "민간·재단"
   },
   {
-   "id": "96254c36e9673c40",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "용산구 Y리더 장학생(성적우수)",
-   "org": "용산구청",
-   "url": "http://www.yongsan.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "money": "200만 원",
-   "amount": 200.0,
-   "condition": "○ 직전학기 12학점 이상 이수하여 90점(A) 이상 취득(100점 만점 기준)한 학생 · ※ 기관확인필요 · ○ 공고일 현재 계속해서 1년 이상 용산구에 주민등록이 되어 있는 대학생 · ○ 당해 연도 국가 또는 타 지방자치단체/민간단체 등 타 장학금 또는 우리구 장학금(새마을/ 통장자녀/ 용산복지재단 등) 수혜를 받았거나 받을 예정인 자○ 생활비 지원 장학금으로 국가장학금과 중복 수혜 가능하나나 국가장학금 …",
-   "benefit": "○ 200만원",
-   "documents": "○ 장학생 신청서○ 장학기금 장학생 지급 신청서○ 서약서○ 주민등록표 초본○ 통장사본○ 가족관계 증빙서류○ 동장 추천서 1부○ 학교장 장학생 추천서 부○ 재학증명서 1부○ 2026학년도 1학기 성적증명서 1부※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "id": "976fce185b6b87c3",
    "auto": true,
    "registry": true,
@@ -7071,21 +6773,6 @@
    "documents": "○ 장학금신청서○ 주민등록등본○ 가족관계증명서○ 재학증명서○ 개인정보 수집이용 및 제공조회 동의서○ 장학금 지급통장 사본○ 직전학기 성적증명서○ 건강보험료 납부확인서 및 건강보험 차격확인서○ 행정정보 공동이용 서비스○ 봉사활동확인서(가점)○ 주민등록번호 뒷자리가 노출되지 않도록 가린 후 제풀※ 자세한 사…"
   },
   {
-   "id": "9ed5ae241ca1b5ca",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "우수논문장학생",
-   "org": "사단법인 의암손병희선생계승사업회",
-   "url": "https://hanulsbh.com/module/board/read_form.htmlbid=tgD2IC&aid=Fpduws&pn=customer",
-   "sector": "교외",
-   "start": "2026-07-03",
-   "end": "2026-09-11",
-   "condition": "○ 전국 대학(원)생 (휴학생 제외) · ※ 기관확인필요",
-   "benefit": "○ 최우수상 : 200만원 / 우수상 : 100만원 / 장려상 : 각 50만원",
-   "documents": "○ 참여의향서 논문계획서※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "id": "9efdb3989169cefb",
    "auto": true,
    "registry": true,
@@ -7124,7 +6811,7 @@
    "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12673/view.do",
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "type": "등록금",
    "sector": "국가"
   },
@@ -7155,7 +6842,7 @@
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
    "posted": "2026-10-29",
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2026-11-23",
    "start": "2026-11-02",
    "type": "생활비",
@@ -7592,7 +7279,7 @@
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
    "posted": "2026-10-07",
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2026-10-23",
    "start": "2026-10-12",
    "method": "온라인 신청 절차와 제출 서류는 원문에서 확인하세요."
@@ -7622,7 +7309,7 @@
    "url": "https://www.dongguk.edu/article/JANGHAKNOTICE/detail/26767273",
    "first": "2026-12-18T16:07:45+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "sector": "민간·재단"
   },
   {
@@ -7901,7 +7588,7 @@
    "url": "https://www.kookmin.ac.kr/user/kmuNews/notice/7/12682/view.do",
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "amount": 800.0,
    "money": " 800만 원",
    "type": "생활비",
@@ -7932,7 +7619,7 @@
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
    "posted": "2026-10-26",
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2026-11-12",
    "start": "2026-10-30",
    "sector": "국가"
@@ -8222,7 +7909,7 @@
    "sector": "대학",
    "school": "충남대",
    "posted": "2026-11-17",
-   "detailAt": "2026-12-18T22:48:55+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "stem": true,
    "type": "생활비",
    "method": "온라인 신청 절차와 제출 서류는 원문에서 확인하세요."
@@ -8937,23 +8624,6 @@
    "documents": "○ 장학생 신청서 1부○ 개인정보제공동의 및 활용승낙서 1부○ 통장사본 1부○ 고등학교 졸업증명서 1부○ 재학증명서 1부○ 부 또는 모 가족관계증명서(상세) 1부○ 부모 모두의 주민등록초본(최근 5년) 1부○ 등록금 납입 영수증 1부○ 학적부○ 국가장학생증명서 또는 장학수혜확인서 1부○ 학자금중복지원방지…"
   },
   {
-   "id": "d1d72aaf18246e58",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "용산구 Y리더 장학생(일반)",
-   "org": "용산구청",
-   "url": "http://www.yongsan.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "money": "200만 원",
-   "amount": 200.0,
-   "condition": "○ 직전학기 12학점이상 이수하여 70점(C) 이상 취득 (100점 만점 기준) · ○ 국민기초생활 보장법 제2조제11호의 기준중위소득 100% 이하의 가구의 자녀로 학비 지원이 필요한 학생 · ※ 기관확인필요 · ○ 공고일 포함하여 1년 이상 계속하여 용산구에 주민등록이 되어 있는 대학생 · ○ 당해 연도 국가 또는 타 지방자치단체·민간단체 등 타 장학금 또는 우리구 장학금(새마을/ 통장자녀/ 용산복지재단 등) 수혜를 받았거나 받을 예정인 자○ 생활비 지원 장학금으로 국가장학금(한국장학재단)과 중복 수혜 가능하나…",
-   "benefit": "○ 200만원",
-   "documents": "○ 장학생 신청서○ 장학기금 장학생 지급 신청서○ 서약서○ 주민등록표 초본○ 통장사본○ 동장 추천서 1부○ 저소득 입증 서류 1부○ 학교장 장학생 추천서 1부○ 재학증명서 1부○ 2026학년도 1학기 성적증명서 1부※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "id": "d20798123932a8a4",
    "auto": true,
    "registry": true,
@@ -8979,23 +8649,6 @@
    "posted": "2026-11-13",
    "detailAt": "2026-12-19T23:06:37+09:00",
    "end": "2026-11-18"
-  },
-  {
-   "id": "d2af90ca758e70ef",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "특별장학생",
-   "org": "재단법인 안산인재육성재단",
-   "url": "https://www.ansanfys.or.kr/sub02/sub01.phptype=view&uid=796",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "amount": 100.0,
-   "money": " 100만 원",
-   "condition": "○ 관내 5개 대학 다양한 분야의 우수 재학생 관내 5개 대학 : 서울예대/신안산대/안산대/한양대 ERICA/한호전※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 선발 공고일 현재 안산시 주민등록을 두고 거주하는 안산시 관내 5개 대학의 재학생 · ※ 기관확인필요",
-   "benefit": "○ 1인당 100만원(생활장학금)※ 타 장학금 중복수혜 가능",
-   "documents": "○ 장학생 추천서○ 개인정보 및 영상정보 수집·이용 동의서○ 서약서○ 본인 주민등록표 초본○ 통장사본※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
    "id": "d31ffc9485904c81",
@@ -9064,23 +8717,6 @@
    "condition": "○ 2026년 1학기 성적이 평균평점 4.5만점 기준 4.2 이상(4.3 만점일 경우 환산하여 제출) 및 최소 12학점 이상 이수※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 고등교육법 제2조에 해당하는 학교의 재학생 · ○ 공고일로부터 12개월 전부터 공고일까지 계속하여 연수구에 주민등록이 되어 있는 학생 또는 부·모(또는 보호자)의 자녀 · ○ 평생교육법에 의거 설립한 학교(전공대학/직업전문학교 등)·외국교육기관은 제외○ 국외유학생·휴학생·정규학기 초과하여 재학 중인 대학생 및 졸업유예학생○ 7개 선발분야 중 1개 분야만 신청 가능○ 중복지원인 경우 등록금 범위…",
    "benefit": "○ 최대 200만원 (동일 학기 등록금 한도 내 중복지원 가능)",
    "documents": "○ 장학생 신청서○ 장학생 추천서○ 개인(신용)정보 수집·이용·제공 및 조회·초상권 사용 동의서○ 주민등록초본 1통통○ 가족관계증명서(부모기준)○ 재학증명서○ 성적증명서○ 타 장학금 수혜사실 확인서※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
-   "id": "d49346c85eea7622",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "저소득장학금",
-   "org": "(재)무안군승달장학회",
-   "url": "http://www.muan.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-31",
-   "end": "2026-09-11",
-   "amount": 150.0,
-   "money": "1인당150만 원",
-   "condition": "○ 직전학기(2026년 1학기) 평균성적 D학점 이상인 재학생·복학생 · ○ 국민기초생활수급권자/장애연금·장애수당 수급자/한부모가족/차상위 본인부담 경감대상자 · ※ 기관확인필요 · ○ 공고일 현재 부모가 무안군에 주소를 두고 1년 이상 계속 거주하거나 부모 중 한 사람이 무안군에 주소를 두고 5년 이상 계속 거주한 군민의 자녀 (보호자(부/모)가 사망한 경우 학생 본인의 주소 확인) · ○ 1세대 1명 선발○ 2025년 하반기 또는 2026년 상반기 승달장학금 수혜자○ 학생 본인이 소득자인 경우(파트타임 제외)○ 방송통신대/사이버대학 등 원격대학/외국 소재 학교에 재학중인 학생 제외○ 외국 소재 학교에 재학…",
-   "benefit": "○ 1인당 150만원",
-   "documents": "○ 장학금 지원신청서○ 개인정보 수집·이용 및 제3자 제공·조회 동의서○ 주민등록등·초본○ 가족관계증명서○ 건강보험료납부확인서○ 건강보험자격확인서 또는 자격득실확인서○ 지방세세목별과세증명서○ 재학증명서○ 성적증명서○ 저소득 증명서류※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
    "revision": 2,
@@ -9437,24 +9073,6 @@
    "documents": "○ 웹폼 형식의 지원서○ 질문에 대해 영어로 답변한 최대 2분 길이의 셀프 영상 파일※ 자세한 사항은 첨부파일 또는 홈페이지 참고ㅓ"
   },
   {
-   "id": "db7a56c6586e05a2",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "무궁화장학생(생활비장학금)",
-   "org": "홍천군무궁화장학회",
-   "url": "https://www.hongcheon.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-24",
-   "end": "2026-09-11",
-   "type": "생활비",
-   "money": "학기당100만 원",
-   "amount": 100.0,
-   "condition": "○ 관내 중학교를 졸업하고 국내 대학에 입학 및 재학 중인 자 (복학생및 편입생 포함 / 학군으로 인하여 관외에서 중학교를 졸업한 경우 포함 · ○ 공고일 현재 본인 또는 부모 중 1명이 홍천군에 주소지를 두고 5년 이상 연속하여 거주한 사람 · ○ 휴학 및 제적학생 제외○ 부정한 방법으로 장학금을 받은 경우○ 그 외 홍천군 무궁화장학회 설치 및 운영조례 제 21조에 해당하는 경우※ 자세한 사항은 첨부파일 또는 홈페이지 참고",
-   "benefit": "○ 학기당 100만원",
-   "documents": "○ 2026년 하반기기 홍천군 무궁화장학금 지원 신청서○ 서약서 및 개인정보 수집 이용 동의서○ 주소 확인 대상자의 주민등록초본 ○ 관내 중학교 졸업증명서○ 대학교 재학증명서※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
    "revision": 2,
    "id": "dba695c3d54f98e3",
    "title": "[학부] 2027 협성장학생 선발 안내",
@@ -9597,7 +9215,7 @@
    "first": "2026-12-18T16:04:44+09:00",
    "auto": true,
    "posted": "2026-10-07",
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2026-11-11",
    "sector": "민간·재단"
   },
@@ -9801,23 +9419,6 @@
    "condition": "○ 직전 학기 학업 성적이 C학점 이상 · ※ 기관확인필요 · ○ 보호자 중 1명이 장수군 관내에 주소를 두고 공고일 이전 2년 이상 계속 거주○ 부모 사망연락두절 등으로 친권자 부재시 학생 주소지 갈음※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 정규학기를 이수했음에도 졸업유예를 위해 재학 중인 경우○ 졸업이수학점 부족 등의 이유로 초과학기인 경우○ 국가 및 지방자치단체 등에서 학비/기숙사비를 제공하는 대학의 경우○ 원격대학(방송통신대학교/사이버대학) 재학생○ 장…",
    "benefit": "○ 100만원 (생활비성)※ 장학금을 이미 지급받은 동일학기 성적증명서로 신청할 수 없음",
    "documents": "○ 장학금 지원 신청서○ 재학증명서○ 보호자 주민등록 초본○ 가족관계증명서○ 개인정보 수집 및 조회 동의서○ 학교폭력부존재각서○ 통장사본○ 보호자가 사실상 연락 두절 상태인 경우 이를 증명할 수 있는 확인서 (해당자)○ 직전 학기 성적 증명서※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
-  },
-  {
-   "id": "e7ac64abcb6c86bb",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "한울타리장학생",
-   "org": "(재)보성군장학재단",
-   "url": "https://www.boseong.go.kr",
-   "sector": "지자체",
-   "start": "2026-08-24",
-   "end": "2026-09-11",
-   "money": "200만 원",
-   "amount": 200.0,
-   "condition": "※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 모 명의 가족관계증명서에 본인을 포함한 형제자매가 2명 이상인 가구의 학생※ 자세한 사항은 첨부파일 또는 홈페이지 참고 · ○ 본인 및 부모(친권자)가 공고일 현재 보성군에 1년 이상 주소를 두고 실제 거주하고 있는 세대의 손·자녀※ 대학생 본인은 타 지역에 주소를 두고 있어도 신청 가능 · ○ 한국장학재단(국가) 등으로부터 학비 등을 지원받는 육사/해사/공사/경찰대등의 학생 및 등록금 납입 총액이 20만원 이하인 대학생(전문대생 포함)○ 정규 학제 기간을 초과하여 재학 중인 학생○ 대학원생 및 국외 유학생○ 개…",
-   "benefit": "○ 200만원",
-   "documents": "○ 장학금 지원 신청서○ 등록금 납입증명서○ 주민등록등본○ 가족관계증명서○ 재학증명서○ 장학생 추천서○ 건강보험료 납부확인서 및 건강보험 자격확인서○ 신청인 서약서○ 개인정보 수집·이용 및 제공·조회 동의서○ 통장사본○ 에세이○ 기타 가점서류※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
    "id": "e8b5b12524949da2",
@@ -10256,23 +9857,6 @@
    "method": "등기우편 관련 안내가 있습니다. 소인과 도착 기준을 구분해 확인하세요."
   },
   {
-   "id": "f4692277a10bf051",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "행복장학생",
-   "org": "재단법인 강서구장학회(서울)",
-   "url": "http://www.gangseo.seoul.kr/",
-   "sector": "지자체",
-   "start": "2026-09-02",
-   "end": "2026-09-11",
-   "money": "100만 원",
-   "amount": 100.0,
-   "condition": "○ 평점평균이 4.5만점에 2.5이상 (4.3만점에 2.3이상) · ○ 저소득 가정(중위소득 100% 이하) · ○ 장학금 지원이 필요한 사회적 배려 대상 가구(기초생활수급자/차상위계층/한부모 가정) · ○ 공고일 기준 현재 강서구에 1년 이상 계속 거주 · ○ 2025년 이후 (재)강서구장학회 장학생으로 선발된 학생○ 2025년~ 2026년 귀뚜라미 장학생으로 선발된 학생○ 국가 또는 지자체·타 재단·학교 등으로부터 등록금 전액을 지원 받는 대학생○ 강서구 관외 소재 학점은행제…",
-   "benefit": "○ 100만원",
-   "documents": "○ 체크리스트○ 장학생 신청서○ 장학생 추천서○ 개인정보제공 동의서○ 서약서○ 자기소개서○ 주민등록등본(동거인 포함)○ 학생 주민등록초본(최근 5년 주소변동 이력 포함)○ 부 또는 모 기준 가족관계증명서○ 재학증명서○ 직전 학기 성적증명서○ 전월세 계약서 또는 무상임대차 계약서 1부(자가가 아닌 경우에 …"
-  },
-  {
    "id": "f4f23061148f4dad",
    "auto": true,
    "registry": true,
@@ -10438,7 +10022,7 @@
    "first": "2026-12-18T16:07:45+09:00",
    "auto": true,
    "posted": "2026-12-10",
-   "detailAt": "2026-12-18T16:19:39+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "end": "2026-12-14",
    "time": "11:00",
    "income": 8,
@@ -10499,21 +10083,6 @@
    "condition": "○ 직전 학기 평점 3.0이상인 자 · ○ 생활이 곤란한 학생 · ○ 광산김씨 후손(남/녀자손)으로서 4년제대학 재학생 · ○ 타 기관 장학금 수혜자 및 현재 4학년은 제외",
    "benefit": "○ 2025년 2학기 등록금 전액(최대 5백 만원 한도)",
    "documents": "○ 장학 신청서 및 이행각서○ 가족관계증명서 및 주민등록 등본○ 2026년도 1학기 성적증명서○ 2026년도 2학기 등록금 납입 영수증 사본○ 부모님의 세목별 과세증명서 및 비과세증명서○ 사진(반명함판/디지털사진 가능)○ 재학증명서○ 해당 학교 또는 타 기관 장학금수혜확인서"
-  },
-  {
-   "id": "fa65b981a6e48226",
-   "auto": true,
-   "registry": true,
-   "source": "한국장학재단 공공데이터",
-   "title": "재능장학생",
-   "org": "안양시 인재육성재단",
-   "url": "https://www.aytalent.or.kr",
-   "sector": "지자체",
-   "start": "2026-08-14",
-   "end": "2026-09-11",
-   "condition": "○ 선발분야 : 인문사회/체육/수·의학/전산/발명·기술/미술/음악/무용·연극 · ○ 안양시에 주소를 두고 국내 각 급 학교에 재학 중인 학생○ 안양시에 소재한 각 급 학교에 재학 중인 학생○ 안양시에 주소를 두고 면학 장려가 필요한1) 만24세 미만의 시민 · ○ 장학금을 받기 위해 허위 기재 및 표절 등 부정한 방법을 행한 경우○ 사전 협의 없이 장학생 활동에 불참하는 등 장학생으로서 현저히 불성실 할 경우○ 기타 장학금을 지급해서는 안 될 중대한 사유(자퇴 등)로 이사회 또는 …",
-   "benefit": "○ 예산 총 5억원 1천만원 범위 내○ 최소 50만원 최대 400만원",
-   "documents": "○ 재능장학생 신청서○ 재능장학생 자격요건 확인서○ 자기소개서○ 개인정보 수집·이용·제공·조회 동의서○ 재학증명서○ 주민등록초본○ 참가 분야별 제출 자료○ 가산점 서류(해당자)※ 자세한 사항은 첨부파일 또는 홈페이지 참고"
   },
   {
    "id": "fa7d472279852e9a",
@@ -10624,7 +10193,7 @@
    "url": "https://www.dongguk.edu/article/JANGHAKNOTICE/detail/26767299",
    "first": "2026-12-18T16:07:45+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "sector": "민간·재단"
   },
   {
@@ -10654,7 +10223,7 @@
    "url": "https://www.donga.ac.kr/article/bbs-63/8583759",
    "first": "2026-12-18T16:19:39+09:00",
    "auto": true,
-   "detailAt": "2026-12-18T16:24:25+09:00",
+   "detailAt": "2026-12-20T03:22:59+09:00",
    "income": 9,
    "sector": "국가"
   },
